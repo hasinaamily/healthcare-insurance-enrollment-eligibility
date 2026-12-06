@@ -1,0 +1,1001 @@
+Member_ID,Age,Gender,State,Insurance_Plan,Carrier,Enrollment_Date,Eligibility_Status,Coverage_Status,Monthly_Premium,Renewal_Date
+M1000,21,Female,NY,Medicare Advantage,Healthfirst,2026-07-13,Eligible,Active,59,2027-04-27
+M1001,43,Other,NY,Commercial,UnitedHealthcare,2025-01-07,Pending,Pending,179,2025-08-15
+M1002,31,Female,NY,Medigap,Fidelis Care,2025-02-14,Eligible,Pending,120,2025-12-28
+M1003,64,Other,NY,Medicaid,MetroPlus,2025-03-23,Ineligible,Terminated,0,2025-10-14
+M1004,63,Male,NY,Medicaid,MetroPlus,2025-09-08,Ineligible,Terminated,0,2026-06-12
+M1005,59,Female,NY,Medicare Advantage,Aetna,2025-03-09,Pending,Terminated,127,2026-01-28
+M1006,76,Female,NY,Medicare Advantage,Fidelis Care,2026-08-22,Ineligible,Active,130,2027-07-17
+M1007,32,Female,NY,Part D,UnitedHealthcare,2026-04-25,Eligible,Active,97,2027-03-12
+M1008,61,Male,NY,Medicare Advantage,WellCare,2025-09-27,Pending,Terminated,76,2026-05-10
+M1009,43,Female,NY,Commercial,Fidelis Care,2026-09-06,Eligible,Pending,222,2027-03-09
+M1010,28,Male,NY,Medicaid,Fidelis Care,2025-05-12,Eligible,Terminated,0,2026-03-28
+M1011,87,Other,NY,Medicare Advantage,UnitedHealthcare,2026-10-28,Ineligible,Active,16,2027-09-05
+M1012,47,Female,NY,Medicaid,Healthfirst,2025-02-02,Pending,Terminated,0,2025-08-19
+M1013,78,Male,NY,Part D,Healthfirst,2025-12-29,Pending,Terminated,92,2026-10-24
+M1014,61,Female,NY,Medicare Advantage,Fidelis Care,2026-03-09,Eligible,Active,113,2027-01-01
+M1015,30,Other,NY,Medicaid,MetroPlus,2026-05-13,Eligible,Active,0,2027-02-19
+M1016,76,Other,NY,Commercial,UnitedHealthcare,2025-10-31,Pending,Active,482,2026-05-13
+M1017,79,Other,NY,Medicare Advantage,Fidelis Care,2025-07-10,Pending,Pending,30,2026-01-23
+M1018,23,Male,NY,Commercial,Aetna,2025-07-29,Eligible,Active,443,2026-04-15
+M1019,15,Female,NY,Commercial,Aetna,2025-12-24,Ineligible,Pending,378,2026-08-23
+M1020,105,Other,NY,Medicaid,MetroPlus,2025-04-20,Ineligible,Active,0,2025-11-25
+M1021,51,Male,NY,Medicaid,UnitedHealthcare,,Eligible,Pending,0,
+M1022,72,Female,NY,Medicaid,WellCare,2026-07-13,Pending,Pending,0,2027-04-13
+M1023,23,Female,NY,Medicare Advantage,Aetna,2026-02-21,Eligible,Active,105,2026-09-28
+M1024,60,Male,NY,Medicare Advantage,WellCare,2025-02-09,Eligible,Pending,89,2025-10-03
+M1025,47,Other,NY,Medicare Advantage,Aetna,2025-10-13,Ineligible,Terminated,84,2026-08-19
+M1026,51,Male,NY,Medicaid,UnitedHealthcare,2025-11-18,Eligible,Terminated,0,2026-09-24
+M1027,15,Male,NY,Part D,WellCare,2026-10-01,Pending,Terminated,49,2027-04-30
+M1028,55,Female,NY,Part D,UnitedHealthcare,2025-06-28,Ineligible,Active,48,2026-03-12
+M1029,59,Male,NY,Medicare Advantage,WellCare,2025-03-28,Pending,Active,192,2026-03-12
+M1030,43,Female,NY,Medicare Advantage,Fidelis Care,2025-03-16,Pending,Terminated,98,2026-02-20
+M1031,18,Female,NY,Part D,WellCare,2025-02-21,Ineligible,Pending,95,2025-09-20
+M1032,58,Male,NY,Commercial,Fidelis Care,2026-07-16,Pending,Pending,232,2027-02-21
+M1033,53,Other,NY,Part D,Aetna,2025-10-20,Ineligible,Active,27,2026-07-12
+M1034,37,Female,NY,Part D,Fidelis Care,2025-03-05,Ineligible,Terminated,99,2025-12-17
+M1035,66,Male,NY,Medigap,UnitedHealthcare,2026-07-14,Ineligible,Pending,224,2027-03-07
+M1036,69,Male,NY,Medicare Advantage,Fidelis Care,2026-02-08,Eligible,Pending,34,2027-01-23
+M1037,51,Female,NY,Part D,UnitedHealthcare,2026-03-08,,Terminated,16,2026-09-24
+M1038,26,Other,NY,Medicaid,MetroPlus,2025-01-21,Eligible,Active,0,2025-09-19
+M1039,50,Female,NY,Commercial,WellCare,2025-06-17,Pending,Pending,394,2026-01-10
+M1040,68,Female,NY,Medicaid,WellCare,2025-11-05,Eligible,Terminated,0,2026-10-04
+M1041,72,Female,NY,Commercial,Healthfirst,2026-05-17,Pending,Pending,462,2027-02-13
+M1042,84,Male,NY,Commercial,Fidelis Care,2026-04-22,Ineligible,Active,144,2027-03-19
+M1043,77,Other,NY,Part D,UnitedHealthcare,2025-07-06,Ineligible,Terminated,99,2026-04-02
+M1044,84,Female,NY,Medicare Advantage,UnitedHealthcare,2025-09-04,Pending,Active,23,2026-08-15
+M1045,49,Other,NY,Medigap,Fidelis Care,2026-07-18,Ineligible,Pending,159,2027-07-12
+M1046,33,Other,NY,Medicare Advantage,WellCare,2026-08-27,Pending,Active,49,2027-07-07
+M1047,56,Other,NY,Medicare Advantage,Healthfirst,2025-05-10,Eligible,Terminated,72,2026-03-11
+M1048,41,Male,NY,Part D,Healthfirst,2025-03-17,Eligible,Terminated,48,2026-03-07
+M1049,89,Other,NY,Commercial,MetroPlus,2026-01-25,Ineligible,Pending,256,2026-11-14
+M1050,30,Female,NY,Medicare Advantage,Healthfirst,2025-06-27,Eligible,Terminated,152,2026-02-02
+M1051,54,Other,NY,Part D,MetroPlus,2026-10-03,Ineligible,Active,92,2027-05-21
+M1052,36,Female,NY,Medigap,Fidelis Care,2026-03-26,Ineligible,Pending,228,2027-03-17
+M1053,23,Other,NY,Medigap,Healthfirst,2026-08-13,Pending,Terminated,110,2027-02-14
+M1054,84,Male,NY,Medicare Advantage,UnitedHealthcare,2026-05-19,Ineligible,Pending,171,2027-03-15
+M1055,70,Male,NY,Part D,Fidelis Care,2025-04-01,Eligible,Pending,75,2025-12-19
+,87,Female,NY,Medicare Advantage,Fidelis Care,2026-10-03,Eligible,Active,73,2027-04-14
+M1057,33,Other,NY,Commercial,WellCare,2026-07-19,Eligible,Active,336,2027-04-29
+M1058,37,Other,NY,Medigap,Aetna,2026-05-10,Ineligible,Pending,148,2027-01-07
+M1059,35,Male,NY,Part D,Fidelis Care,2025-01-03,Pending,Terminated,72,2025-09-16
+M1060,79,Other,NY,Commercial,Aetna,2025-09-02,Ineligible,Terminated,342,2026-04-29
+M1061,67,Other,NY,Medicare Advantage,Healthfirst,2026-08-28,Ineligible,Pending,3,2027-03-21
+M1062,37,Male,NY,Medigap,UnitedHealthcare,2025-12-03,Ineligible,Terminated,283,2026-10-15
+M1063,87,Female,NY,Medicare Advantage,Aetna,2025-04-03,Pending,Active,113,2025-10-25
+M1064,21,Female,NY,Medigap,UnitedHealthcare,2026-06-28,Eligible,Active,256,2027-06-17
+M1065,48,Other,NY,Medicare Advantage,WellCare,2025-09-19,Ineligible,Active,18,2026-07-15
+M1066,56,Male,NY,Medigap,Aetna,2026-01-29,Eligible,Pending,247,2026-08-24
+M1067,20,Other,NY,Part D,Fidelis Care,2025-02-20,Ineligible,Active,87,2025-12-24
+M1068,42,Other,NY,Medicare Advantage,WellCare,2025-11-13,Pending,Active,23,2026-05-20
+M1069,71,Female,NY,Commercial,Aetna,2025-10-07,Ineligible,Pending,482,2026-06-09
+M1070,77,Female,NY,Medicare Advantage,WellCare,2026-02-11,Ineligible,Pending,3,2026-12-30
+M1071,65,Other,NY,Medigap,WellCare,2025-04-21,Eligible,Terminated,183,2026-02-15
+M1072,26,Male,NY,Medigap,Healthfirst,2025-02-08,Eligible,Terminated,134,2025-12-11
+M1073,87,Other,NY,Medicare Advantage,WellCare,2026-05-17,Eligible,Active,113,2027-01-23
+M1074,64,Other,NY,Medigap,WellCare,2026-02-12,Ineligible,Active,264,2026-09-11
+M1075,24,Female,NY,Medicare Advantage,MetroPlus,2026-07-22,Eligible,Active,152,2027-03-14
+M1018,87,Female,NY,Medicaid,Healthfirst,2026-01-02,Pending,Active,0,2026-08-30
+M1077,71,Other,NY,Medicaid,Aetna,2025-04-22,Pending,Terminated,0,2025-12-14
+M1078,21,Male,NY,Part D,Healthfirst,2026-03-31,Ineligible,Active,26,2026-10-17
+M1079,88,Male,NY,Commercial,UnitedHealthcare,2026-03-17,Eligible,Terminated,493,2027-03-11
+M1080,73,Female,NY,Part D,UnitedHealthcare,2025-04-08,Pending,Active,97,2025-12-24
+M1081,28,Female,NY,Medigap,Fidelis Care,2026-07-30,Eligible,Terminated,340,2027-07-16
+M1082,24,Other,NY,Medigap,Fidelis Care,2025-06-08,Eligible,Terminated,194,2026-01-31
+M1083,46,Other,NY,Commercial,WellCare,2026-09-16,Ineligible,Pending,459,2027-09-08
+M1084,15,Other,NY,Part D,WellCare,2025-02-01,Eligible,Pending,53,2025-12-13
+M1085,59,Other,NY,Commercial,Healthfirst,2026-09-25,Ineligible,Pending,348,2027-04-13
+M1086,45,Female,NY,Medigap,Aetna,2026-08-31,Ineligible,Pending,253,2027-08-16
+M1087,45,Male,NY,Medigap,Healthfirst,2026-03-17,Pending,Terminated,243,2026-12-19
+M1088,27,Other,NY,Medicaid,UnitedHealthcare,2025-11-17,Ineligible,Pending,0,2026-10-09
+M1089,59,Other,NY,Part D,Aetna,2025-04-19,Ineligible,Pending,49,2026-03-15
+M1090,39,Other,NY,Medicaid,MetroPlus,2025-12-24,Eligible,Active,0,2026-12-04
+M1091,37,Other,NY,Medicaid,WellCare,2026-08-01,Pending,Terminated,0,2027-05-22
+M1092,59,Other,NY,Medigap,Healthfirst,2026-10-09,Pending,Terminated,118,2027-06-16
+M1093,25,Male,NY,Medicaid,Healthfirst,2026-06-04,Pending,Terminated,0,2027-04-28
+M1094,42,Male,NY,Commercial,Healthfirst,2025-12-18,Pending,Active,226,2026-07-07
+M1095,85,Female,NY,Medigap,Aetna,2025-12-13,Pending,Active,184,2026-06-24
+M1096,54,Other,NY,Commercial,Aetna,2025-05-25,Pending,Pending,166,2026-02-08
+M1097,57,Other,NY,Medigap,WellCare,2026-06-24,Ineligible,Active,192,2027-06-10
+M1098,61,Male,NY,Medicare Advantage,MetroPlus,2025-10-30,Pending,Terminated,134,2026-05-23
+M1099,34,Female,NY,Medicare Advantage,WellCare,2025-06-19,Ineligible,Terminated,60,2025-12-27
+M1100,75,Female,NY,Medigap,UnitedHealthcare,2025-07-18,Ineligible,Pending,299,2026-06-09
+M1101,38,Other,NY,Medicare Advantage,Healthfirst,2026-01-16,Pending,Active,72,2026-08-10
+M1102,75,Female,NY,Part D,MetroPlus,2025-12-24,Eligible,Pending,40,2026-10-06
+M1103,46,Female,NY,Medigap,MetroPlus,2026-04-29,Pending,Terminated,101,2026-11-30
+M1104,45,Other,NY,Commercial,Healthfirst,2025-09-01,Eligible,Terminated,334,2026-03-12
+M1105,81,Female,NY,Commercial,WellCare,,Ineligible,Pending,195,
+M1106,64,Other,NY,Commercial,Fidelis Care,2026-02-04,Pending,Pending,229,2026-08-14
+M1107,26,Other,NY,Medicaid,WellCare,2025-05-17,Ineligible,Active,0,2026-04-01
+M1108,79,Female,NY,Medicaid,UnitedHealthcare,2025-07-26,Eligible,Pending,0,2026-03-14
+M1109,87,Female,NY,Medicare Advantage,Healthfirst,2025-12-06,Ineligible,Terminated,112,2026-09-06
+M1110,41,Male,NY,Medigap,Fidelis Care,2025-03-26,Ineligible,Active,239,2025-10-12
+M1111,59,Male,NY,Part D,UnitedHealthcare,2026-03-31,Pending,Pending,88,2026-10-07
+M1112,25,Other,NY,Part D,WellCare,2025-02-01,Pending,Active,26,2026-01-02
+M1113,64,Other,NY,Medicaid,WellCare,2026-01-15,Pending,Pending,0,2026-08-02
+M1114,49,Female,NY,Medicare Advantage,UnitedHealthcare,2025-05-01,Pending,Terminated,73,2026-01-02
+M1115,43,Female,NY,Part D,WellCare,2025-03-31,Pending,Active,80,2025-12-17
+M1116,38,Other,NY,Medicare Advantage,Fidelis Care,2025-07-25,Ineligible,Terminated,146,2026-03-22
+M1117,88,Female,NY,Medicaid,WellCare,2026-06-23,Pending,Pending,0,2027-04-03
+M1118,84,Other,NY,Commercial,MetroPlus,2025-02-26,Eligible,Active,265,2026-01-04
+M1119,84,Female,NY,Medigap,Fidelis Care,2026-10-03,Eligible,Active,251,2027-08-15
+M1120,61,Other,NY,Medicaid,Healthfirst,2026-10-19,Pending,Terminated,0,2027-06-23
+M1121,81,Other,NY,Medigap,Aetna,2026-02-20,Pending,Pending,206,2026-09-06
+M1122,36,Other,NY,Medigap,Aetna,2025-05-14,Pending,Active,219,2026-03-21
+M1123,36,Male,NY,Part D,UnitedHealthcare,2025-06-13,Pending,Active,73,2026-05-06
+M1124,57,Female,NY,Part D,MetroPlus,2025-12-28,Ineligible,Terminated,96,2026-09-06
+M1125,31,Male,NY,Medigap,Aetna,2025-02-22,Ineligible,Active,198,2025-10-09
+M1126,53,Other,NY,Commercial,Healthfirst,2025-12-14,Eligible,Terminated,305,2026-09-13
+M1127,35,Male,NY,Commercial,Fidelis Care,2025-05-24,Ineligible,Terminated,478,2026-04-25
+M1128,82,Other,NY,Part D,Aetna,2025-01-18,Eligible,Terminated,49,2026-01-05
+M1129,21,Male,NY,Commercial,WellCare,2026-05-07,Pending,Pending,175,2027-04-13
+M1130,32,Male,NY,Medigap,UnitedHealthcare,2026-02-25,Ineligible,Terminated,286,2027-01-27
+M1131,44,Other,NY,Part D,Aetna,2026-04-16,Pending,Terminated,97,2027-01-08
+M1132,79,Female,NY,Medigap,MetroPlus,2025-11-01,Eligible,Pending,181,2026-10-27
+M1133,53,Other,NY,Commercial,UnitedHealthcare,2025-05-30,Pending,Pending,435,2026-02-07
+M1134,43,Male,NY,Commercial,MetroPlus,2026-08-24,Pending,Active,426,2027-03-04
+M1135,60,Female,NY,Medicare Advantage,Fidelis Care,2025-06-11,Ineligible,Pending,82,2026-04-08
+M1136,29,Female,NY,Commercial,Healthfirst,2025-06-29,Eligible,Pending,353,2026-02-09
+M1137,55,Female,NY,Medigap,Healthfirst,2025-12-10,Pending,Active,317,2026-11-19
+M1138,32,Other,NY,Part D,WellCare,2025-12-12,Pending,Active,88,2026-11-02
+M1139,72,Female,NY,Part D,MetroPlus,2026-05-04,Eligible,Active,67,2027-01-02
+M1140,56,Other,NY,Medicaid,Aetna,2025-03-05,Ineligible,Terminated,0,2025-12-29
+M1141,57,Other,NY,Medigap,MetroPlus,2025-05-17,Pending,Pending,206,2026-03-09
+M1142,86,Female,NY,Medicare Advantage,Fidelis Care,2025-03-25,Pending,Terminated,28,2026-02-03
+M1143,82,Other,NY,Medicare Advantage,Fidelis Care,2025-07-30,Eligible,Pending,14,2026-05-31
+M1144,76,Other,NY,Part D,Aetna,2026-02-10,Pending,Active,15,2026-08-09
+M1145,87,Female,NY,Part D,UnitedHealthcare,2025-05-19,Ineligible,Pending,67,2026-04-29
+M1146,66,Other,NY,Commercial,Aetna,2026-07-05,Pending,Active,487,2027-02-02
+M1147,87,Male,NY,Medicare Advantage,Aetna,2025-07-13,Eligible,Terminated,107,2026-07-13
+M1148,20,Female,NY,Medicaid,UnitedHealthcare,2025-02-19,Ineligible,Terminated,0,2025-08-29
+M1149,25,Male,NY,Medicare Advantage,WellCare,2026-08-15,Ineligible,Active,169,2027-08-02
+M1150,53,Other,NY,Medicare Advantage,UnitedHealthcare,2025-02-18,Pending,Terminated,81,2026-01-28
+M1151,56,Other,NY,Part D,MetroPlus,2025-05-28,Pending,Pending,81,2025-12-08
+M1152,50,Other,NY,Medicaid,Aetna,2025-07-15,Pending,Active,0,2026-04-17
+M1153,89,Female,NY,Medigap,Healthfirst,2025-07-14,Pending,Pending,334,2026-02-09
+M1154,44,Female,NY,Commercial,Aetna,2026-07-01,Ineligible,Pending,338,2027-03-16
+M1155,78,Male,NY,Medicare Advantage,UnitedHealthcare,2025-08-15,Ineligible,Terminated,148,2026-02-15
+M1156,43,Male,NY,Commercial,UnitedHealthcare,2025-12-12,Pending,Pending,335,2026-10-13
+M1157,39,Other,NY,Part D,Fidelis Care,2025-03-02,Pending,Active,62,2025-09-17
+M1158,26,Female,NY,Medicare Advantage,Aetna,2026-10-16,Ineligible,Active,1,2027-09-18
+M1159,20,Male,NY,Commercial,Healthfirst,2026-03-17,Eligible,Terminated,176,2026-10-28
+M1160,50,Male,NY,Part D,UnitedHealthcare,2025-09-07,Ineligible,Active,93,2026-05-02
+M1161,22,Male,NY,Part D,Healthfirst,2025-06-25,Pending,Terminated,22,2026-04-12
+M1162,47,Other,NY,Commercial,Healthfirst,2025-10-15,Pending,Pending,108,2026-09-04
+M1163,68,Male,NY,Medicare Advantage,Fidelis Care,2026-02-03,Ineligible,Terminated,35,2026-12-18
+M1164,28,Male,NY,Medicaid,MetroPlus,2025-12-15,Pending,Pending,0,2026-11-17
+M1165,75,Male,NY,Commercial,UnitedHealthcare,2026-08-23,Pending,Active,465,2027-03-12
+M1166,66,Other,NY,Medicare Advantage,Aetna,,Ineligible,Pending,26,
+M1167,75,Other,NY,Part D,Healthfirst,2025-04-06,,Pending,59,2025-12-25
+M1168,89,Female,NY,Commercial,WellCare,2025-05-23,Ineligible,Active,322,2026-01-26
+M1169,27,Female,NY,Part D,MetroPlus,2025-05-19,Ineligible,Pending,52,2026-02-24
+M1170,35,Other,NY,Medicare Advantage,MetroPlus,2025-11-23,Pending,Terminated,200,2026-11-15
+M1171,68,Other,NY,Medicare Advantage,Fidelis Care,2026-07-18,Pending,Pending,177,2027-05-12
+M1172,70,Female,NY,Medigap,WellCare,2026-03-10,Ineligible,Pending,249,2026-09-24
+M1173,71,Male,NY,Commercial,Healthfirst,2025-09-12,Eligible,Active,388,2026-06-09
+M1174,69,Male,NY,Part D,Healthfirst,2026-06-07,Pending,Active,67,2027-04-25
+M1175,82,Female,NY,Part D,UnitedHealthcare,2025-03-29,Ineligible,Pending,36,2025-10-31
+M1176,30,Other,NY,Part D,Aetna,2025-04-28,Pending,Active,41,2026-01-20
+M1177,60,Male,NY,Medicare Advantage,WellCare,2026-10-18,Eligible,Active,115,2027-07-26
+M1178,45,Other,NY,Medicaid,Fidelis Care,2025-11-30,Ineligible,Pending,0,2026-06-27
+M1179,67,Other,NY,Medicaid,UnitedHealthcare,2025-11-01,Eligible,Pending,0,2026-09-28
+M1180,41,Female,NY,Commercial,Fidelis Care,2026-01-28,Pending,Terminated,188,2026-11-28
+M1181,35,Male,NY,Commercial,Aetna,2026-05-12,Pending,Pending,309,2027-02-14
+M1182,74,Female,NY,Commercial,MetroPlus,2025-10-09,Eligible,Terminated,480,2026-06-19
+M1183,83,Female,NY,Medigap,Aetna,2025-02-12,Pending,Pending,126,2025-12-01
+M1184,49,Female,NY,Part D,Healthfirst,2025-05-01,Eligible,Terminated,98,2025-12-27
+M1185,72,Female,NY,Medicare Advantage,Healthfirst,2026-06-30,Eligible,Terminated,74,2027-05-13
+M1186,83,Other,NY,Medicaid,UnitedHealthcare,2025-10-11,Pending,Active,0,2026-05-11
+M1187,49,Other,NY,Part D,Fidelis Care,2026-10-05,Eligible,Active,61,2027-07-27
+M1188,65,Male,NY,Medigap,WellCare,2026-04-15,Ineligible,Terminated,201,2027-04-08
+M1189,45,Male,NY,Medigap,Fidelis Care,2026-05-12,Eligible,Terminated,300,2027-05-01
+M1190,38,Female,NY,Part D,WellCare,2026-10-28,Eligible,Pending,20,2027-07-05
+M1191,39,Other,NY,Medigap,MetroPlus,2025-04-04,Eligible,Active,251,2025-10-01
+M1192,105,Female,NY,Part D,UnitedHealthcare,2026-01-28,Eligible,Pending,27,2026-08-22
+M1193,35,Other,NY,Medicare Advantage,,2026-10-28,Pending,Terminated,38,2027-07-24
+M1194,74,Female,NY,Medicaid,Healthfirst,2026-01-29,Ineligible,Active,0,2026-11-14
+M1195,88,Other,NY,Commercial,WellCare,2025-11-05,Pending,Pending,251,2026-10-06
+M1196,48,Female,NY,Medicare Advantage,Fidelis Care,2025-01-13,Eligible,Terminated,107,2025-10-01
+M1197,78,Female,NY,Medicaid,Healthfirst,2025-02-10,Pending,Terminated,0,2025-11-18
+M1198,69,Other,NY,Commercial,Aetna,2025-03-22,Eligible,Pending,400,2025-11-09
+M1199,26,Male,NY,Medicare Advantage,Healthfirst,2025-04-29,Eligible,Terminated,168,2026-03-30
+M1200,35,Female,NY,Part D,Fidelis Care,2025-09-23,Pending,Pending,25,2026-04-23
+M1201,72,Female,NY,Medigap,Fidelis Care,2026-05-24,Eligible,Terminated,142,2027-02-20
+M1202,31,Other,NY,Medicaid,,2025-01-13,Ineligible,Active,0,2025-11-09
+M1203,22,Other,NY,Part D,MetroPlus,2025-11-24,Pending,Terminated,96,2026-06-11
+M1204,84,Male,NY,Medicaid,Aetna,2025-11-15,,Active,0,2026-10-02
+M1205,49,Other,NY,Part D,MetroPlus,2026-07-14,,Pending,13,2027-03-13
+M1206,19,Female,NY,Part D,WellCare,2025-07-30,Ineligible,Active,28,2026-03-27
+M1207,47,Other,NY,Part D,Aetna,2025-03-28,Eligible,Pending,19,2026-01-31
+M1208,34,Male,NY,Medigap,UnitedHealthcare,2025-12-01,Eligible,Active,134,2026-08-07
+M1209,37,Male,NY,Part D,Healthfirst,2025-08-01,Ineligible,Active,30,2026-05-26
+M1210,23,Male,NY,Medicare Advantage,MetroPlus,2026-02-10,Ineligible,Active,7,2027-01-29
+M1211,89,Female,NY,Medicaid,MetroPlus,2025-03-05,Eligible,Pending,0,2025-10-27
+M1212,28,Male,NY,Medicaid,Healthfirst,2026-10-24,Eligible,Pending,0,2027-05-24
+M1213,24,Other,NY,Part D,UnitedHealthcare,2026-01-27,Ineligible,Active,45,2026-09-08
+M1214,22,Other,NY,Medicare Advantage,UnitedHealthcare,2026-07-18,Ineligible,Pending,51,2027-02-05
+M1215,49,Other,NY,Medicaid,WellCare,2026-07-12,Pending,Pending,0,2027-04-06
+M1216,46,Male,NY,Medicaid,UnitedHealthcare,2026-08-22,Eligible,Active,0,2027-03-30
+M1217,25,Female,NY,Commercial,UnitedHealthcare,2025-06-27,Ineligible,Terminated,283,2026-05-24
+M1218,63,Other,NY,Medicare Advantage,MetroPlus,2026-05-20,Ineligible,Active,59,2026-12-30
+M1219,15,Female,NY,Medigap,Aetna,2025-06-01,Eligible,Pending,345,2026-01-03
+M1220,68,Male,NY,Medigap,MetroPlus,2026-03-24,Pending,Terminated,347,2027-01-22
+M1221,63,Other,NY,Medicare Advantage,WellCare,2025-05-11,Pending,Pending,197,2025-11-07
+M1222,58,Other,NY,Medicare Advantage,Healthfirst,2025-05-25,Eligible,Pending,42,2025-12-10
+M1223,60,Male,NY,Medicare Advantage,Healthfirst,2025-04-21,Ineligible,Pending,42,2025-10-30
+M1224,66,Male,NY,Medicaid,Fidelis Care,2025-08-19,Eligible,Pending,0,2026-03-05
+M1225,61,Male,NY,Medicare Advantage,Fidelis Care,2025-04-06,Ineligible,Pending,167,2026-03-09
+M1226,38,Male,NY,Medicare Advantage,UnitedHealthcare,2026-07-08,Ineligible,Active,100,2027-03-17
+M1227,37,Female,NY,Part D,WellCare,2026-05-07,Eligible,Pending,20,2026-11-09
+M1228,68,Other,NY,Medigap,Fidelis Care,2026-01-15,Eligible,Pending,212,2026-10-16
+M1229,52,Female,NY,Medicaid,Aetna,2026-02-28,Eligible,Pending,0,2027-01-24
+M1230,86,Male,NY,Commercial,UnitedHealthcare,2026-02-09,Eligible,Terminated,392,2027-02-06
+M1231,33,Male,NY,Medicare Advantage,MetroPlus,2025-07-17,Eligible,Pending,51,2026-05-01
+M1232,51,Other,NY,Medicaid,Fidelis Care,2025-11-30,Ineligible,Active,0,2026-10-09
+M1233,84,Female,NY,Part D,Fidelis Care,2025-04-13,Eligible,Terminated,54,2026-03-03
+M1234,80,Male,NY,Medicaid,UnitedHealthcare,2026-09-16,Eligible,Pending,0,2027-06-25
+M1235,78,Male,NY,Medicaid,Aetna,2026-05-19,Eligible,Active,0,2027-05-09
+M1236,74,Male,NY,Medigap,Fidelis Care,2025-07-12,Pending,Terminated,322,2026-04-22
+M1237,38,Other,NY,Commercial,Fidelis Care,2025-01-30,Eligible,Pending,125,2025-09-18
+M1238,53,Male,NY,Commercial,Healthfirst,2025-09-05,Ineligible,Pending,400,2026-08-03
+M1239,51,Other,NY,Medicaid,UnitedHealthcare,2026-08-09,Eligible,Terminated,0,2027-03-31
+M1240,83,Other,NY,Medicaid,MetroPlus,2026-09-08,Ineligible,Pending,0,2027-05-03
+M1241,53,Male,NY,Medigap,MetroPlus,2026-06-18,Pending,Terminated,269,2027-03-26
+M1242,89,Other,NY,Medigap,Healthfirst,2025-12-11,Ineligible,Pending,267,2026-11-19
+M1243,56,Other,NY,Medicare Advantage,Fidelis Care,2025-11-24,Eligible,Pending,66,2026-11-23
+M1244,22,Other,NY,Medicare Advantage,WellCare,2026-07-02,Pending,Pending,43,2027-04-29
+M1245,41,Male,NY,Medicare Advantage,WellCare,2025-07-07,Pending,Pending,57,2026-03-29
+M1246,60,Other,NY,Medigap,Healthfirst,2026-10-12,Eligible,Active,228,2027-09-15
+M1247,85,Female,NY,Medicare Advantage,MetroPlus,2026-08-07,Eligible,Terminated,46,2027-05-31
+M1248,40,Female,NY,Medicaid,MetroPlus,2025-06-22,Ineligible,Active,0,2026-01-28
+M1249,72,Male,NY,Part D,Fidelis Care,2026-01-18,Pending,Terminated,10,2026-10-07
+M1250,62,Female,NY,Part D,Aetna,2025-02-16,Ineligible,Terminated,77,2025-10-28
+M1251,35,Male,NY,Medigap,MetroPlus,2026-02-18,Pending,Active,287,2026-10-13
+M1252,33,Other,NY,Medicaid,WellCare,2026-07-02,Eligible,Terminated,0,2027-05-30
+M1253,32,Male,NY,Medicaid,UnitedHealthcare,2025-07-30,Eligible,Terminated,0,2026-07-06
+M1254,35,Female,NY,Commercial,Healthfirst,2025-04-19,Eligible,Terminated,203,2026-03-20
+M1255,38,Male,NY,Medicare Advantage,UnitedHealthcare,2025-01-03,Eligible,Terminated,126,2025-07-24
+M1256,83,Other,NY,Medicaid,WellCare,2025-10-31,Eligible,Active,0,2026-05-11
+M1257,58,Female,NY,Medicaid,,2025-05-22,Ineligible,Pending,0,2025-12-31
+M1258,29,Male,NY,Medicare Advantage,UnitedHealthcare,2025-10-06,Ineligible,Terminated,42,2026-09-27
+M1259,25,Female,NY,Medicaid,Fidelis Care,2026-08-06,Pending,Pending,0,2027-03-20
+M1260,34,Male,NY,Medicaid,UnitedHealthcare,2025-09-25,Pending,Terminated,0,2026-03-27
+M1261,46,Other,NY,Medigap,WellCare,2025-04-08,Ineligible,Terminated,264,2025-12-07
+M1262,89,Other,NY,medicaid,MetroPlus,2026-04-26,Eligible,Pending,223,2026-12-04
+M1263,82,Other,NY,Part D,MetroPlus,2026-03-31,Eligible,Pending,50,2027-01-19
+M1264,20,Male,NY,Medicaid,Healthfirst,2026-09-11,Ineligible,Terminated,0,2027-08-20
+M1265,61,Female,NY,Medicare Advantage,Aetna,2026-09-27,Pending,Pending,29,2027-09-25
+M1266,18,Other,NY,Medigap,Aetna,2025-02-16,Eligible,Terminated,284,2025-12-19
+M1267,43,Male,NY,Medicare Advantage,MetroPlus,2025-04-21,Pending,Terminated,31,2025-10-29
+M1268,82,Male,NY,Medicaid,Healthfirst,2026-03-20,Pending,Active,0,2027-01-17
+M1269,34,Other,NY,Commercial,Aetna,2026-01-29,Pending,Pending,303,2026-12-30
+M1270,75,Female,NY,Part D,WellCare,2026-07-15,Pending,Terminated,37,2027-07-12
+M1271,55,Other,NY,Medicare Advantage,WellCare,2025-07-02,Pending,Active,194,2026-06-24
+M1272,71,Other,NY,Medigap,UnitedHealthcare,2026-06-20,Eligible,Active,151,2027-03-24
+M1273,54,Female,NY,Medicaid,Aetna,2026-07-09,Eligible,Terminated,0,2027-04-30
+M1274,89,Other,NY,Medigap,Healthfirst,2026-02-01,Ineligible,Active,103,2027-01-22
+M1275,74,Other,NY,Medigap,Fidelis Care,2025-07-21,Ineligible,Terminated,119,2026-03-07
+M1276,83,Female,NY,Part D,Aetna,2026-08-22,Ineligible,Active,15,2027-02-19
+M1277,24,Other,NY,Commercial,Aetna,2026-08-10,Pending,Active,194,2027-02-24
+M1278,38,Other,NY,Part D,MetroPlus,2025-12-06,Eligible,Terminated,77,2026-08-18
+M1279,19,Male,NY,Part D,WellCare,2026-09-29,Pending,Pending,24,2027-04-07
+M1280,54,Other,NY,Medigap,Fidelis Care,2025-02-14,Eligible,Active,342,2026-01-26
+M1281,86,Other,NY,Medicaid,WellCare,2026-03-11,Pending,Terminated,0,2026-10-29
+M1282,27,Female,NY,Medicaid,Aetna,2025-03-17,Pending,Active,0,2025-11-16
+M1283,75,Male,NY,Medigap,WellCare,2025-01-07,Eligible,Terminated,111,2025-12-11
+M1284,82,Other,NY,Medigap,Aetna,2026-03-25,Eligible,Terminated,156,2027-03-09
+M1285,87,Other,NY,Medicare Advantage,WellCare,2025-01-12,Eligible,Active,146,2025-11-30
+M1286,28,Other,NY,Medigap,WellCare,2025-05-26,Pending,Active,129,2026-01-17
+M1287,24,Other,NY,Part D,Healthfirst,2025-03-10,Pending,Pending,55,2025-10-26
+M1288,30,Female,NY,Medicare Advantage,UnitedHealthcare,2025-11-10,Pending,Pending,109,2026-06-17
+M1289,46,Other,NY,Part D,Aetna,2025-12-06,Ineligible,Pending,72,2026-09-30
+M1290,28,Female,NY,Commercial,WellCare,2025-03-20,Pending,Terminated,396,2025-09-20
+M1291,22,Other,NY,Commercial,MetroPlus,2025-08-17,Pending,Active,337,2026-07-13
+M1292,64,Other,NY,Medicare Advantage,Fidelis Care,2026-06-11,Eligible,Terminated,168,2027-01-17
+M1293,79,Female,NY,Medicare Advantage,MetroPlus,2026-01-14,Eligible,Pending,99,2026-12-31
+M1294,23,Other,NY,Medigap,Fidelis Care,2025-10-08,Pending,Active,196,2026-06-12
+M1295,27,Male,NY,Medicare Advantage,Aetna,2025-12-20,,Active,112,2026-10-19
+M1296,53,Female,NY,Medicare Advantage,WellCare,2025-08-24,Pending,Terminated,122,2026-05-15
+M1297,70,Female,NY,Medicare Advantage,MetroPlus,2026-06-09,Eligible,Pending,46,2027-05-01
+M1298,20,Other,NY,Medigap,MetroPlus,2026-04-28,Eligible,Terminated,136,2026-12-07
+M1299,41,Other,NY,Medigap,WellCare,2026-04-10,Eligible,Active,127,2026-10-24
+M1300,82,Female,NY,Commercial,UnitedHealthcare,2026-09-07,Pending,Active,346,2027-07-20
+M1301,87,Other,NY,Part D,Aetna,2026-06-27,Ineligible,Terminated,99,2027-04-26
+M1302,50,Female,NY,Medicaid,Fidelis Care,,Pending,Terminated,0,
+M1303,66,Other,NY,Medigap,Healthfirst,2026-10-30,Pending,Pending,256,2027-07-03
+M1304,44,Other,NY,Part D,Fidelis Care,2025-09-17,Ineligible,Pending,27,2026-08-10
+M1305,47,Other,NY,Medicare Advantage,Fidelis Care,2025-12-13,Pending,Active,41,2026-11-15
+M1306,29,Male,NY,Commercial,Healthfirst,2026-01-15,Pending,Pending,414,2026-07-23
+M1307,25,Female,NY,Part D,MetroPlus,2026-06-15,Pending,Terminated,39,2026-12-20
+M1308,64,Female,NY,Medicare Advantage,Aetna,2025-12-28,Pending,Active,188,2026-10-07
+M1309,88,Other,NY,Commercial,Aetna,2025-07-19,,Active,308,2026-04-28
+M1310,82,Female,NY,Commercial,Fidelis Care,2026-08-12,Ineligible,Active,487,2027-06-01
+M1311,76,Female,NY,Part D,Healthfirst,2025-08-14,Ineligible,Pending,76,2026-04-09
+M1312,51,Female,NY,Part D,Aetna,2025-07-02,Eligible,Pending,33,2026-03-29
+M1313,42,Female,NY,Medicare Advantage,Aetna,2025-07-27,Ineligible,Active,30,2026-06-30
+M1314,81,Other,NY,Medicaid,Aetna,2026-05-20,Ineligible,Terminated,0,2027-04-12
+M1315,34,Male,NY,Part D,Healthfirst,2026-02-08,Ineligible,Terminated,76,2026-09-20
+M1316,19,Male,NY,Commercial,Aetna,2025-09-23,Eligible,Terminated,275,2026-05-28
+M1317,44,Male,NY,Medigap,Aetna,2026-08-09,Pending,Active,284,2027-07-02
+M1318,73,Female,NY,Medicare Advantage,WellCare,2025-01-10,Eligible,Terminated,132,2025-11-13
+M1319,80,Other,NY,Commercial,Healthfirst,2025-03-03,Ineligible,Active,330,2025-11-03
+M1320,64,Male,NY,Medigap,Healthfirst,2026-09-13,Pending,Active,350,2027-08-06
+M1321,83,Other,NY,Part D,UnitedHealthcare,2026-04-20,Eligible,Pending,63,2026-11-23
+M1322,27,Male,NY,Medicare Advantage,WellCare,2025-10-01,Ineligible,Pending,191,2026-07-09
+M1323,70,Female,NY,Medicare Advantage,WellCare,2025-03-23,Eligible,Pending,140,2025-12-29
+M1324,85,Female,NY,Medicaid,MetroPlus,2026-02-04,Pending,Terminated,0,2026-10-05
+M1325,39,Other,NY,Medigap,Aetna,2026-04-24,Ineligible,Active,348,2027-03-08
+M1326,76,Other,NY,Commercial,WellCare,2025-11-14,Pending,Active,326,2026-09-13
+M1327,37,Female,NY,Commercial,MetroPlus,2026-04-26,Ineligible,Pending,253,2027-04-17
+M1220,47,Other,NY,Medigap,Fidelis Care,2025-09-13,Ineligible,Active,167,2026-08-24
+M1329,84,Other,NY,Medigap,WellCare,2025-10-03,Eligible,Active,263,2026-04-18
+M1330,80,Female,NY,Medicare Advantage,Fidelis Care,2025-04-15,Pending,Active,59,2025-11-13
+M1331,45,Male,NY,Part D,UnitedHealthcare,2025-02-02,Eligible,Pending,19,2025-09-07
+M1332,50,Female,NY,Medicaid,WellCare,2026-03-30,Eligible,Active,0,2026-10-04
+M1333,78,Male,NY,Medigap,WellCare,2026-07-17,Ineligible,Active,192,2027-03-18
+M1334,45,Female,NY,Part D,MetroPlus,2026-08-22,Eligible,Terminated,98,2027-04-21
+M1335,65,Female,NY,Medicare Advantage,WellCare,2026-10-03,Pending,Terminated,27,2027-07-01
+M1336,89,Male,NY,Part D,Healthfirst,2026-01-02,Eligible,Pending,81,2026-09-03
+M1337,42,Other,NY,Medigap,UnitedHealthcare,2026-09-06,Eligible,Active,215,2027-07-24
+M1338,64,Other,NY,Commercial,MetroPlus,2026-09-27,Eligible,Active,437,2027-08-31
+M1339,42,Male,NY,Commercial,Aetna,2026-10-19,Pending,Active,166,2027-05-11
+M1340,31,Female,NY,Medicaid,UnitedHealthcare,2026-06-23,Ineligible,Active,0,2027-05-20
+M1341,44,Female,NY,Part D,Healthfirst,2026-03-02,Eligible,Pending,77,2027-02-26
+M1342,56,Female,NY,Commercial,WellCare,2026-01-30,Pending,Terminated,191,2026-12-10
+M1343,31,Other,NY,Medigap,WellCare,2025-04-17,Pending,Pending,268,2025-11-29
+M1344,74,Male,NY,Commercial,Aetna,2026-02-27,Pending,Active,388,2026-12-14
+M1345,88,Male,NY,Medigap,UnitedHealthcare,2025-01-01,,Active,327,2025-09-10
+M1346,46,Male,NY,Medicaid,WellCare,2026-07-21,Pending,Active,0,2027-06-12
+M1347,51,Other,NY,Medicare Advantage,Aetna,2026-02-14,Pending,Pending,123,2026-10-07
+M1348,30,Male,NY,Medicaid,Fidelis Care,2025-02-27,Ineligible,Pending,0,2025-11-19
+M1349,47,Other,NY,Medicaid,WellCare,2025-11-09,Pending,Pending,0,2026-07-28
+M1350,24,Male,NY,Part D,Fidelis Care,2025-08-16,Eligible,Active,70,2026-05-23
+M1351,69,Male,NY,Commercial,WellCare,2025-05-19,Ineligible,Terminated,200,2026-01-04
+M1352,85,Female,NY,Medigap,Aetna,2026-08-13,Ineligible,Pending,148,2027-07-30
+M1353,21,Female,NY,Medigap,UnitedHealthcare,2026-03-28,Eligible,Active,293,2026-11-22
+M1354,24,Other,NY,Medicare Advantage,Aetna,2025-04-24,Eligible,Terminated,137,2026-02-18
+M1355,51,Other,NY,Medicare Advantage,WellCare,2026-08-20,Eligible,Active,72,2027-06-30
+M1356,52,Other,NY,Medicaid,WellCare,2026-01-04,Ineligible,Terminated,0,2026-07-07
+M1357,83,Female,NY,Medigap,Fidelis Care,2025-07-10,Pending,Active,110,2026-05-03
+M1358,60,Other,NY,Medicare Advantage,WellCare,2026-10-03,Ineligible,Terminated,65,2027-08-07
+M1359,21,Male,NY,Medicare Advantage,UnitedHealthcare,2025-03-31,Pending,Terminated,175,2026-02-07
+M1360,37,Male,NY,Commercial,Fidelis Care,2026-10-31,Pending,Active,258,2027-09-14
+M1361,35,Female,NY,Commercial,Aetna,2026-06-30,Eligible,Active,472,2027-01-26
+M1362,70,Male,NY,Part D,WellCare,2025-10-08,Eligible,Active,88,2026-05-24
+M1363,47,Female,NY,Medicaid,WellCare,2025-05-18,Ineligible,Pending,0,2026-04-17
+M1364,78,Female,NY,Medicare Advantage,Healthfirst,2026-02-27,Eligible,Active,45,2027-02-13
+M1365,80,Male,NY,Medicare Advantage,Healthfirst,2026-01-25,Pending,Terminated,152,2026-11-01
+M1366,22,Male,NY,Part D,Healthfirst,2025-09-09,Pending,Pending,76,2026-06-17
+M1367,42,Male,NY,Medigap,Aetna,2026-03-09,Pending,Active,218,2026-09-18
+M1368,82,Other,NY,Commercial,UnitedHealthcare,2025-01-26,Pending,Pending,146,2025-12-23
+M1369,38,Female,NY,Medicaid,UnitedHealthcare,2025-03-29,Pending,Terminated,0,2026-01-01
+M1370,88,Female,NY,Medigap,WellCare,2025-06-16,Pending,Pending,179,2026-01-27
+M1371,54,Female,NY,Medicare Advantage,Healthfirst,2025-09-17,Ineligible,Active,155,2026-07-21
+M1372,78,Male,NY,Medicaid,Healthfirst,2026-07-15,Pending,Active,0,2027-06-20
+M1373,62,Female,NY,Commercial,Aetna,2025-03-31,Eligible,Pending,412,2026-01-11
+M1374,89,Male,NY,Commercial,Healthfirst,2025-11-03,Eligible,Terminated,133,2026-08-07
+M1375,53,Male,NY,Commercial,MetroPlus,2025-04-22,Pending,Pending,470,2026-03-29
+M1376,54,Male,NY,Medigap,Fidelis Care,2025-05-13,Pending,Pending,226,2026-03-16
+M1377,47,Female,NY,Medicaid,UnitedHealthcare,2025-05-01,Pending,Pending,0,2025-12-20
+M1378,45,Female,NY,Medigap,Healthfirst,2026-06-03,Eligible,Pending,201,2026-12-01
+M1379,21,Female,NY,Medigap,WellCare,2026-05-01,Eligible,Terminated,217,2027-04-11
+M1380,60,Male,NY,Medicaid,Aetna,2025-11-20,Eligible,Pending,0,2026-05-23
+M1381,63,Female,NY,Medigap,Aetna,2026-10-04,Pending,Active,252,2027-05-14
+M1382,57,Male,NY,Medicaid,Healthfirst,2025-09-01,Eligible,Active,0,2026-05-16
+M1383,43,Male,NY,Commercial,UnitedHealthcare,2025-06-07,Pending,Pending,497,2026-04-06
+M1384,30,Other,NY,Medicare Advantage,Healthfirst,2026-06-19,Eligible,Terminated,22,2027-03-05
+M1385,31,Other,NY,Medigap,Aetna,2025-08-03,Ineligible,Pending,297,2026-03-20
+M1386,37,Female,NY,Medicaid,Fidelis Care,2025-07-31,Ineligible,Terminated,0,2026-06-16
+M1387,39,Other,NY,Medigap,Healthfirst,2026-04-28,Eligible,Active,209,2026-11-06
+M1388,75,Male,NY,Medigap,WellCare,2026-07-01,Pending,Terminated,219,2027-04-26
+M1389,77,Female,NY,Medicare Advantage,Fidelis Care,2026-01-08,Pending,Pending,116,2027-01-02
+M1390,32,Male,NY,Medicare Advantage,Aetna,2025-05-11,Pending,Pending,142,2026-02-18
+M1391,86,Other,NY,Part D,MetroPlus,2026-05-09,Eligible,Terminated,65,2027-01-31
+M1392,61,Female,NY,Medicare Advantage,Healthfirst,2026-08-11,Pending,Pending,142,2027-03-08
+M1393,57,Female,NY,Commercial,Fidelis Care,2026-01-24,Pending,Active,171,2027-01-04
+M1394,18,Other,NY,Medicare Advantage,Aetna,2026-08-15,Pending,Pending,145,2027-04-04
+M1395,73,Male,NY,Medicaid,Fidelis Care,2026-02-18,Eligible,Terminated,0,2026-10-31
+,89,Male,NY,Medicaid,Healthfirst,2026-08-28,Pending,Pending,0,2027-05-16
+M1397,40,Female,NY,Commercial,Aetna,2025-06-07,Eligible,Active,431,2026-05-24
+M1398,80,Female,NY,Medicaid,UnitedHealthcare,2026-09-11,Eligible,Pending,0,2027-08-16
+M1399,63,Male,NY,Commercial,UnitedHealthcare,2025-08-31,Ineligible,Terminated,287,2026-05-06
+M1400,79,Female,NY,Commercial,WellCare,2026-06-24,Ineligible,Terminated,412,2027-03-02
+M1401,27,Other,NY,Commercial,Healthfirst,2026-07-02,Ineligible,Pending,393,2027-04-28
+M1402,55,Female,NY,Commercial,WellCare,2025-09-24,Pending,Active,436,2026-07-22
+M1403,21,Female,NY,Medicare Advantage,Aetna,2026-09-23,Eligible,Terminated,44,2027-05-26
+M1404,75,Female,NY,Medigap,MetroPlus,2026-06-25,Eligible,Terminated,339,2027-03-19
+M1405,70,Female,NY,Part D,MetroPlus,2025-12-20,Eligible,Pending,61,2026-08-24
+M1406,86,Other,NY,Part D,MetroPlus,2026-03-22,Ineligible,Terminated,97,2027-01-10
+M1407,86,Male,NY,Commercial,Aetna,2025-10-01,Pending,Pending,495,2026-06-03
+M1408,42,Other,NY,Medicare Advantage,Healthfirst,2025-03-11,Pending,Pending,89,2025-10-02
+M1409,42,Other,NY,Medicaid,Fidelis Care,2025-08-11,Eligible,Active,0,2026-07-20
+M1410,66,Other,NY,Commercial,MetroPlus,2025-07-08,Pending,Terminated,332,2026-05-03
+M1411,72,Other,NY,Medigap,Healthfirst,2025-03-05,Eligible,Pending,145,2025-11-25
+M1412,43,Female,NY,Part D,Fidelis Care,2025-08-12,Ineligible,Active,14,2026-03-07
+M1413,50,Female,NY,Part D,,2025-02-08,Eligible,Pending,83,2025-10-14
+M1362,80,Male,NY,Medicaid,Healthfirst,2026-05-09,Ineligible,Pending,0,2027-03-22
+M1415,29,Male,NY,Medicaid,Aetna,2025-06-30,Pending,Terminated,0,2026-04-04
+M1416,63,Other,NY,Part D,MetroPlus,2025-01-26,Eligible,Active,79,2025-12-23
+M1417,75,Female,NY,Medicaid,Aetna,2025-02-13,Pending,Pending,0,2025-10-05
+M1418,86,Other,NY,Medicare Advantage,Healthfirst,2026-05-16,Pending,Terminated,166,2027-03-12
+M1419,24,Female,NY,Part D,Fidelis Care,2025-04-19,Pending,Active,64,2026-03-17
+M1420,69,Other,NY,Commercial,Aetna,2025-08-07,Eligible,Active,240,2026-07-04
+M1421,65,Male,NY,Medicare Advantage,Healthfirst,2026-10-10,Eligible,Active,1,2027-05-18
+M1045,54,Male,NY,Medicare Advantage,WellCare,2026-04-07,Pending,Terminated,46,2026-11-17
+M1423,29,Male,NY,Medigap,Fidelis Care,2025-05-01,Pending,Terminated,229,2025-11-21
+M1424,44,Female,NY,Medicaid,WellCare,2026-05-01,Pending,Active,0,2026-12-07
+M1425,73,Other,NY,Part D,WellCare,2026-07-05,Ineligible,Active,40,2027-01-08
+M1426,59,Other,NY,Medigap,Healthfirst,2025-04-11,Eligible,Active,118,2026-01-21
+M1427,73,Other,NY,Part D,Aetna,2025-07-18,Eligible,Active,98,2026-03-24
+M1428,32,Male,NY,Part D,Aetna,2025-10-30,Pending,Terminated,80,2026-10-08
+M1429,84,Female,NY,Commercial,UnitedHealthcare,2026-03-15,Eligible,Terminated,213,2026-11-13
+M1430,37,Female,NY,Part D,Healthfirst,2026-06-01,Ineligible,Terminated,22,2027-04-12
+M1431,89,Other,NY,Part D,MetroPlus,2025-09-02,Eligible,Pending,30,2026-03-24
+M1432,21,Male,NY,Medicare Advantage,UnitedHealthcare,2026-01-15,,Terminated,18,2027-01-10
+M1433,85,Male,NY,Medigap,Fidelis Care,2025-08-01,Pending,Terminated,338,2026-02-17
+M1434,64,Female,NY,Part D,Fidelis Care,2026-01-11,Pending,Terminated,36,2026-11-30
+M1435,87,Male,NY,Commercial,WellCare,2025-08-19,Pending,Pending,127,2026-04-24
+M1436,80,Female,NY,Part D,WellCare,2025-10-27,Pending,Active,34,2026-07-28
+M1437,28,Female,NY,Medigap,Healthfirst,2025-10-10,Ineligible,Active,233,2026-05-15
+M1438,71,Other,NY,Medicare Advantage,UnitedHealthcare,2026-10-23,Eligible,Active,133,2027-06-08
+M1439,61,Male,NY,Part D,WellCare,2026-07-16,Pending,Pending,31,2027-03-30
+M1440,65,Female,NY,Medicare Advantage,UnitedHealthcare,2026-09-26,Pending,Active,181,2027-09-23
+M1441,37,Female,NY,Medicaid,Fidelis Care,2025-09-24,Pending,Terminated,0,2026-05-14
+M1442,65,Female,NY,Commercial,Healthfirst,2026-05-27,Ineligible,Terminated,379,2027-03-20
+M1443,55,Male,NY,Commercial,Fidelis Care,2026-03-29,Pending,Active,171,2026-10-23
+M1444,21,Female,NY,Part D,Aetna,2026-10-19,Eligible,Pending,35,2027-08-29
+M1445,75,Female,NY,Commercial,UnitedHealthcare,2026-09-12,Pending,Active,466,2027-03-25
+M1446,65,Male,NY,Medigap,UnitedHealthcare,2025-03-31,Pending,Pending,173,2026-01-18
+M1447,72,Male,NY,Medicare Advantage,Fidelis Care,2025-08-01,Ineligible,Terminated,193,2026-06-11
+M1448,52,Other,NY,Part D,MetroPlus,2026-01-26,Eligible,Pending,84,2026-11-27
+M1449,77,Female,NY,Medicare Advantage,WellCare,2026-04-29,Ineligible,Pending,176,2027-04-14
+M1450,53,Female,NY,Commercial,Fidelis Care,2026-03-23,Pending,Terminated,161,2027-02-26
+M1451,20,Female,NY,Commercial,Aetna,2025-05-19,Ineligible,Terminated,282,2025-11-28
+M1452,27,Other,NY,Medicare Advantage,Fidelis Care,2026-07-11,Pending,Pending,175,2027-03-28
+M1453,86,Female,NY,Medicaid,Aetna,2026-05-12,Eligible,Terminated,0,2026-12-19
+M1454,89,Other,NY,Commercial,WellCare,2025-04-27,Eligible,Active,345,2025-11-12
+M1455,35,Other,NY,Commercial,Aetna,2025-11-08,Eligible,Terminated,172,2026-06-06
+M1456,44,Female,NY,Part D,Healthfirst,2026-05-11,Eligible,Terminated,75,2026-11-17
+M1457,50,Male,NY,Medicaid,Healthfirst,2025-07-30,Eligible,Active,0,2026-03-18
+M1458,53,Male,NY,Medigap,Fidelis Care,2026-09-20,Eligible,Terminated,295,2027-08-11
+M1459,42,Female,NY,Commercial,WellCare,2025-08-08,Ineligible,Terminated,194,2026-08-04
+M1460,41,Male,NY,Part D,MetroPlus,2025-11-18,Pending,Pending,100,2026-06-14
+M1461,28,Female,NY,Part D,Fidelis Care,2026-03-31,Ineligible,Pending,34,2027-01-09
+M1462,78,Male,NY,Medicare Advantage,WellCare,2025-04-18,Pending,Active,36,2026-02-25
+M1463,31,Female,NY,Medicaid,MetroPlus,2026-09-02,Eligible,Pending,0,2027-06-12
+M1464,52,Other,NY,Part D,WellCare,2026-02-19,Ineligible,Pending,23,2026-12-26
+M1465,47,Female,NY,Medicaid,Healthfirst,2026-05-26,Ineligible,Pending,0,2027-01-06
+M1466,30,Other,NY,Commercial,UnitedHealthcare,2026-05-25,Pending,Terminated,379,2027-01-26
+M1467,73,Female,NY,Part D,UnitedHealthcare,2025-02-06,Pending,Pending,100,2025-12-25
+M1468,57,Male,NY,Medicaid,UnitedHealthcare,2026-07-07,Pending,Terminated,0,2027-05-04
+M1469,66,Male,NY,Medigap,Healthfirst,2025-05-12,Pending,Terminated,187,2026-02-05
+M1470,63,Female,NY,Medicare Advantage,WellCare,2025-03-28,Ineligible,Active,5,2025-10-10
+M1471,72,Male,NY,Medigap,UnitedHealthcare,2025-11-21,Ineligible,Pending,125,2026-08-27
+M1472,81,Other,NY,Medigap,Aetna,2026-03-23,Eligible,Terminated,154,2027-02-28
+M1473,69,Other,NY,Medicaid,Fidelis Care,2025-12-11,Pending,Active,0,2026-11-01
+M1474,56,Male,NY,Part D,Aetna,2026-02-16,Ineligible,Terminated,33,2026-12-24
+M1475,84,Other,NY,Part D,WellCare,2025-10-02,Pending,Pending,82,2026-08-14
+M1476,43,Female,NY,Medicare Advantage,WellCare,2026-03-22,Pending,Pending,68,2026-10-04
+M1477,50,Female,NY,Part D,MetroPlus,2025-09-09,Ineligible,Pending,64,2026-05-26
+M1478,38,Female,NY,Medigap,Aetna,2025-06-30,Pending,Active,114,2026-01-06
+M1479,56,Male,NY,Medigap,Healthfirst,2025-05-24,Pending,Active,233,2026-04-15
+M1480,85,Female,NY,Medicare Advantage,Aetna,2026-08-22,Ineligible,Active,44,2027-04-19
+M1481,70,Other,NY,Medicaid,Aetna,2025-04-26,Ineligible,Pending,0,2026-02-08
+M1482,64,Male,NY,Medigap,Fidelis Care,2025-02-25,Eligible,Pending,179,2026-02-11
+M1483,33,Female,NY,Part D,UnitedHealthcare,2025-09-19,Ineligible,Active,66,2026-05-17
+M1484,70,Male,NY,Medicaid,UnitedHealthcare,2026-02-27,Pending,Active,0,2026-11-19
+M1485,82,Male,NY,Commercial,Fidelis Care,2026-04-10,Pending,Terminated,327,2026-10-20
+M1486,69,Male,NY,Medigap,Healthfirst,2026-06-13,Eligible,Terminated,205,2027-05-25
+M1487,79,Female,NY,Medigap,Fidelis Care,2025-10-16,Ineligible,Pending,341,2026-07-29
+M1488,20,Other,NY,Commercial,Healthfirst,2025-07-23,Eligible,Pending,407,2026-03-03
+M1489,65,Other,NY,medicaid,Fidelis Care,2026-04-10,Eligible,Active,197,2027-02-10
+M1490,52,Male,NY,Part D,MetroPlus,2025-10-17,Ineligible,Active,13,2026-06-02
+M1491,75,Male,NY,Commercial,UnitedHealthcare,2026-04-26,Pending,Active,465,2027-01-13
+M1492,50,Other,NY,Medicaid,MetroPlus,2025-12-29,Pending,Active,0,2026-12-15
+M1258,56,Other,NY,Medigap,Fidelis Care,2025-07-03,Ineligible,Pending,133,2026-05-07
+M1494,73,Female,NY,Medigap,MetroPlus,2025-10-15,Ineligible,Pending,256,2026-08-01
+M1495,84,Female,NY,Medigap,UnitedHealthcare,2025-06-04,Pending,Active,148,2026-05-18
+M1496,22,Female,NY,Part D,UnitedHealthcare,2026-01-01,Ineligible,Active,28,2026-11-20
+M1497,54,Female,NY,Commercial,Fidelis Care,2026-08-23,Pending,Active,313,2027-02-20
+M1498,81,Male,NY,Medicaid,WellCare,2026-01-18,Ineligible,Active,0,2026-08-13
+M1499,79,Male,NY,Commercial,Aetna,2026-09-30,Pending,Terminated,166,2027-06-20
+M1500,54,Female,NY,Medicaid,Fidelis Care,2026-02-13,Ineligible,Active,0,2026-10-12
+M1501,54,Other,NY,Medicare Advantage,UnitedHealthcare,2025-11-14,Eligible,Active,94,2026-10-14
+M1502,67,Other,NY,Commercial,UnitedHealthcare,2026-09-21,Ineligible,Terminated,274,2027-08-28
+M1503,37,Other,NY,Commercial,UnitedHealthcare,2026-05-05,Pending,Active,367,2026-12-03
+M1504,88,Female,NY,Commercial,UnitedHealthcare,2026-04-21,Ineligible,Terminated,141,2027-03-12
+M1505,77,Female,NY,Part D,UnitedHealthcare,2025-11-01,Ineligible,Pending,89,2026-11-01
+M1506,41,Female,NY,Commercial,WellCare,2026-07-02,,Terminated,344,2027-04-09
+M1507,80,Other,NY,Medigap,WellCare,2025-11-06,Eligible,Active,278,2026-06-08
+M1508,44,Female,NY,Medicare Advantage,WellCare,2026-07-06,Ineligible,Pending,5,2027-03-20
+M1509,74,Male,NY,Medicaid,Fidelis Care,2025-10-29,Eligible,Active,0,2026-08-05
+M1510,71,Other,NY,Commercial,Fidelis Care,2025-02-07,Pending,Terminated,447,2025-12-08
+M1511,47,Other,NY,Medicaid,Aetna,2025-10-02,Ineligible,Terminated,0,2026-07-15
+M1512,73,Male,NY,Medicare Advantage,UnitedHealthcare,2025-08-13,Ineligible,Terminated,168,2026-08-03
+M1513,67,Other,NY,Medigap,MetroPlus,2025-10-17,Pending,Active,151,2026-05-07
+M1514,71,Male,NY,Medigap,Fidelis Care,2025-01-19,Ineligible,Active,311,2025-09-22
+M1515,26,Female,NY,Commercial,Fidelis Care,2025-09-22,Eligible,Terminated,236,2026-06-19
+M1516,83,Female,NY,Medicaid,UnitedHealthcare,2025-04-24,Pending,Active,0,2026-03-26
+M1517,31,Female,NY,Medicare Advantage,MetroPlus,2026-03-29,Pending,Active,165,2027-01-30
+M1518,33,Male,NY,Part D,Healthfirst,2026-05-01,Eligible,Pending,63,2027-03-06
+M1519,37,Other,NY,Part D,MetroPlus,2026-02-28,Pending,Pending,13,2026-12-22
+M1520,84,Female,NY,Medigap,MetroPlus,2026-02-07,Pending,Terminated,114,2027-01-22
+M1521,84,Male,NY,Part D,WellCare,2025-11-08,,Pending,77,2026-07-26
+M1522,69,Female,NY,Commercial,Fidelis Care,2025-12-20,Ineligible,Pending,143,2026-12-01
+M1523,34,Other,NY,Medigap,Fidelis Care,2026-06-18,Eligible,Terminated,251,2027-05-26
+M1524,56,Other,NY,Medicaid,Aetna,2026-06-04,Pending,Pending,0,2026-12-13
+M1525,76,Female,NY,Commercial,WellCare,2026-09-02,Ineligible,Terminated,393,2027-05-16
+M1526,84,Female,NY,Medigap,MetroPlus,2026-01-05,Pending,Pending,120,2026-08-10
+M1527,34,Male,NY,Medicaid,Fidelis Care,2026-07-27,Ineligible,Terminated,0,2027-05-04
+M1528,80,Male,NY,Medicare Advantage,MetroPlus,2026-04-14,Pending,Active,177,2027-04-09
+M1529,38,Male,NY,Medicaid,UnitedHealthcare,2026-01-14,Pending,Pending,0,2026-07-23
+M1530,55,Female,NY,Medicare Advantage,UnitedHealthcare,2025-11-09,Eligible,Pending,0,2026-07-02
+M1531,23,Other,NY,Medigap,Aetna,2026-05-02,Eligible,Terminated,262,2027-04-02
+M1532,75,Other,NY,Medigap,Fidelis Care,2026-02-24,Ineligible,Terminated,327,2026-12-02
+M1533,29,Other,NY,Medicaid,WellCare,2026-10-23,Eligible,Terminated,0,2027-09-11
+M1534,84,Male,NY,Commercial,Healthfirst,2026-06-29,Ineligible,Active,461,2026-12-30
+M1535,28,Other,NY,Medigap,Healthfirst,2025-01-24,Ineligible,Terminated,181,2025-09-07
+M1536,30,Male,NY,Medicare Advantage,Healthfirst,2026-02-22,Pending,Active,6,2026-09-05
+M1537,30,Male,NY,Medigap,Healthfirst,2025-09-03,Eligible,Terminated,198,2026-07-30
+M1538,58,Male,NY,Medicaid,UnitedHealthcare,2025-01-20,Pending,Terminated,0,2025-12-16
+M1539,70,Other,NY,Commercial,MetroPlus,2025-06-22,Ineligible,Terminated,331,2026-05-05
+M1540,55,Female,NY,Medicaid,UnitedHealthcare,2025-09-14,Ineligible,Active,0,2026-06-18
+M1541,23,Other,NY,Commercial,Healthfirst,2025-05-06,Pending,Pending,207,2026-05-06
+M1542,58,Male,NY,Medigap,WellCare,2025-09-09,Ineligible,Terminated,184,2026-05-29
+M1543,18,Female,NY,Medicaid,UnitedHealthcare,2026-05-16,Eligible,Terminated,0,2027-03-29
+M1544,74,Male,NY,Part D,Aetna,2025-01-09,Eligible,Active,12,2025-10-10
+M1545,63,Other,NY,Medigap,MetroPlus,2026-05-21,Ineligible,Terminated,280,2026-11-26
+M1546,68,Male,NY,Commercial,MetroPlus,2026-08-03,Pending,Terminated,165,2027-07-03
+M1547,47,Other,NY,Medigap,WellCare,2026-06-30,Pending,Active,340,2027-06-19
+M1548,24,Male,NY,Part D,UnitedHealthcare,2026-06-15,Pending,Terminated,38,2027-03-14
+M1549,86,Female,NY,Part D,Healthfirst,2025-01-26,Pending,Active,41,2025-09-20
+M1550,26,Female,NY,Medicaid,Healthfirst,2026-10-04,Eligible,Active,0,2027-06-05
+M1551,60,Female,NY,Medicaid,Fidelis Care,2025-04-08,Eligible,Active,0,2026-03-02
+M1552,26,Female,NY,Part D,Fidelis Care,2025-03-09,Pending,Pending,61,2025-09-19
+M1553,47,Other,NY,Commercial,UnitedHealthcare,2026-03-15,Eligible,Terminated,500,2027-02-16
+M1554,42,Female,NY,Commercial,Fidelis Care,2025-07-18,Pending,Pending,315,2026-02-15
+M1555,41,Female,NY,Medicaid,Fidelis Care,2026-10-30,Pending,Active,0,2027-07-16
+M1556,61,Female,NY,Commercial,WellCare,2025-09-01,Eligible,Active,202,2026-07-21
+M1557,26,Other,NY,Part D,UnitedHealthcare,2025-12-06,Ineligible,Pending,52,2026-10-26
+M1558,23,Female,NY,Medicare Advantage,UnitedHealthcare,2025-09-02,Pending,Pending,47,2026-05-24
+M1559,19,Female,NY,Commercial,Aetna,2026-10-09,Eligible,Active,201,2027-07-08
+M1560,51,Male,NY,Commercial,MetroPlus,2025-09-26,Pending,Terminated,156,2026-03-30
+M1561,76,Male,NY,Medicare Advantage,Fidelis Care,2025-03-08,Eligible,Pending,177,2025-10-07
+M1562,49,Other,NY,Commercial,Fidelis Care,2025-06-02,Pending,Active,360,2025-12-12
+M1563,44,Male,NY,Commercial,Fidelis Care,2026-10-23,Ineligible,Active,264,2027-07-25
+M1564,79,Male,NY,Part D,UnitedHealthcare,2026-08-21,Eligible,Pending,40,2027-04-11
+M1565,66,Male,NY,Medigap,MetroPlus,2025-10-30,Eligible,Pending,231,2026-07-27
+M1566,77,Male,NY,Part D,UnitedHealthcare,2026-03-29,Eligible,Active,47,2027-03-09
+M1567,28,Female,NY,Medicaid,Aetna,2025-07-25,Ineligible,Terminated,0,2026-07-12
+M1568,53,Other,NY,Medicare Advantage,WellCare,,Ineligible,Pending,200,
+M1569,19,Other,NY,Medicare Advantage,MetroPlus,2025-08-03,Pending,Pending,184,2026-06-11
+M1570,28,Female,NY,Part D,WellCare,2026-03-26,Eligible,Terminated,26,2027-02-11
+M1571,81,Male,NY,Medigap,UnitedHealthcare,2026-02-18,Pending,Terminated,105,2027-02-09
+M1572,35,Male,NY,Commercial,Fidelis Care,2026-08-11,Eligible,Active,373,2027-05-15
+M1573,60,Male,NY,Medigap,Healthfirst,2025-07-01,Pending,Active,150,2026-06-22
+M1574,54,Male,NY,Commercial,Healthfirst,2025-01-12,Ineligible,Active,166,2025-10-24
+M1575,26,Female,NY,Medicare Advantage,Aetna,2026-05-02,Ineligible,Terminated,183,2027-03-25
+M1576,18,Male,NY,Medicaid,Fidelis Care,2026-06-23,Ineligible,Terminated,0,2027-05-14
+M1577,76,Other,NY,Medigap,MetroPlus,2025-07-03,Ineligible,Terminated,146,2026-04-19
+M1578,23,Female,NY,Medigap,Fidelis Care,2025-03-10,Eligible,Pending,295,2026-03-09
+M1579,27,Other,NY,Medigap,MetroPlus,2026-06-03,Eligible,Terminated,291,2026-12-06
+M1580,69,Male,NY,medicaid,Healthfirst,2025-05-20,Ineligible,Active,380,2026-03-14
+M1581,74,Male,NY,Medicare Advantage,Healthfirst,2025-07-01,Pending,Active,171,2026-05-13
+M1582,37,Female,NY,Medicare Advantage,WellCare,2026-03-29,Pending,Terminated,168,2027-03-06
+M1583,57,Other,NY,Medicaid,UnitedHealthcare,2025-09-13,Eligible,Pending,0,2026-05-12
+M1584,42,Female,NY,Medicare Advantage,Healthfirst,2025-06-21,Ineligible,Pending,82,2025-12-29
+M1585,44,Male,NY,Part D,MetroPlus,2025-11-28,Pending,Pending,37,2026-09-06
+M1586,53,Male,NY,Medicaid,MetroPlus,2026-09-06,Pending,Terminated,0,2027-03-31
+M1587,59,Other,NY,Part D,WellCare,2025-06-29,Ineligible,Terminated,71,2026-06-20
+M1588,75,Other,NY,Medicare Advantage,WellCare,2025-08-27,Ineligible,Pending,193,2026-03-26
+M1589,35,Male,NY,Medicare Advantage,MetroPlus,2025-09-01,Ineligible,Pending,34,2026-07-31
+M1590,23,Male,NY,Medigap,MetroPlus,2025-12-06,Pending,Terminated,163,2026-07-26
+M1591,46,Male,NY,Commercial,UnitedHealthcare,2025-03-08,Eligible,Active,204,2025-09-21
+M1592,88,Female,NY,Medicare Advantage,UnitedHealthcare,2025-11-15,Eligible,Terminated,63,2026-07-03
+M1593,43,Male,NY,Medicaid,Aetna,2025-06-21,Pending,Pending,0,2026-04-05
+M1594,79,Male,NY,Part D,Aetna,2025-06-06,Ineligible,Pending,68,2026-01-16
+M1595,79,Female,NY,Part D,,2026-05-28,Ineligible,Pending,60,2027-02-27
+M1596,80,Other,NY,Medicaid,Healthfirst,2025-05-08,Eligible,Pending,0,2026-03-28
+M1597,62,Male,NY,Medigap,WellCare,2026-03-11,Ineligible,Pending,261,2026-11-08
+M1598,36,Male,NY,Medicare Advantage,Fidelis Care,2025-06-15,Pending,Pending,101,2026-01-04
+M1599,28,Female,NY,Part D,UnitedHealthcare,2025-11-06,Pending,Terminated,49,2026-09-18
+M1600,29,Other,NY,Medigap,Aetna,2026-02-12,Eligible,Active,124,2026-08-12
+M1601,85,Male,NY,Part D,Aetna,2025-05-18,Pending,Pending,82,2025-12-30
+M1602,25,Female,NY,Medigap,UnitedHealthcare,2026-10-02,Eligible,Active,196,2027-09-09
+M1603,21,Male,NY,Part D,,2025-09-30,Pending,Active,22,2026-03-30
+M1604,66,Male,NY,Part D,Aetna,2025-12-11,Ineligible,Pending,95,2026-09-04
+M1605,63,Female,NY,Medicaid,WellCare,2025-05-23,Pending,Terminated,0,2025-12-20
+M1606,75,Other,NY,Part D,WellCare,2026-10-16,Eligible,Active,51,2027-07-05
+M1607,80,Other,NY,Medicaid,UnitedHealthcare,2025-04-13,Pending,Active,0,2025-12-24
+M1608,82,Male,NY,Medicaid,WellCare,2026-04-24,Eligible,Terminated,0,2027-02-12
+M1609,29,Other,NY,Medicaid,Aetna,2025-10-15,Pending,Terminated,0,2026-06-17
+M1610,86,Male,NY,Medicaid,Aetna,2026-08-13,Eligible,Pending,0,2027-07-12
+M1611,66,Other,NY,Part D,MetroPlus,2025-10-25,Ineligible,Active,24,2026-05-15
+M1612,58,Other,NY,Medicaid,Fidelis Care,2026-02-02,Ineligible,Active,0,2026-10-21
+M1613,46,Female,NY,Commercial,Aetna,2025-10-31,Pending,Terminated,245,2026-09-03
+M1614,22,Male,NY,Commercial,Healthfirst,2026-08-11,Ineligible,Pending,130,2027-04-03
+M1615,44,Female,NY,Medicaid,MetroPlus,2026-02-06,Eligible,Terminated,0,2027-01-20
+M1616,78,Male,NY,Part D,WellCare,2025-07-19,Ineligible,Pending,84,2026-06-04
+M1617,56,Female,NY,Commercial,WellCare,2025-05-29,Pending,Pending,471,2026-01-14
+M1618,36,Male,NY,Medicare Advantage,Healthfirst,2026-05-01,Eligible,Terminated,86,2026-11-10
+M1619,69,Female,NY,Medicare Advantage,Aetna,2025-06-26,Pending,Terminated,168,2026-03-29
+M1620,66,Other,NY,Part D,Healthfirst,2025-05-05,Pending,Terminated,83,2026-04-21
+M1621,30,Female,NY,Part D,WellCare,2025-11-02,Ineligible,Terminated,33,2026-05-26
+M1622,68,Other,NY,Commercial,Fidelis Care,2026-07-06,Eligible,Active,437,2027-06-17
+M1623,105,Male,NY,Medicaid,Fidelis Care,2025-06-15,Eligible,Active,0,2026-02-15
+M1624,87,Other,NY,Medicaid,Healthfirst,2026-06-16,Pending,Active,0,2027-02-26
+M1625,84,Male,NY,Commercial,MetroPlus,2025-02-15,Eligible,Active,168,2025-10-01
+M1626,63,Other,NY,Commercial,Fidelis Care,2026-01-26,Ineligible,Pending,446,2026-09-04
+M1627,86,Other,NY,Medigap,WellCare,2026-01-17,Pending,Pending,310,2026-12-28
+M1628,73,Other,NY,Medicare Advantage,Healthfirst,2026-07-16,Pending,Pending,199,2027-04-06
+M1629,46,Female,NY,Part D,MetroPlus,2025-04-18,Eligible,Pending,85,2025-11-15
+M1630,85,Other,NY,Medigap,Fidelis Care,2025-02-19,Eligible,Terminated,273,2025-11-25
+M1631,69,Female,NY,Medigap,Fidelis Care,2025-05-10,Pending,Terminated,263,2026-03-31
+M1632,49,Male,NY,Part D,Aetna,2026-05-30,Pending,Active,49,2027-03-15
+M1633,57,Male,NY,Medicaid,Healthfirst,2025-04-06,Eligible,Terminated,0,2025-10-17
+M1634,19,Male,NY,Commercial,MetroPlus,2026-06-12,Pending,Pending,107,2027-05-31
+M1635,18,Other,NY,Commercial,MetroPlus,2026-06-25,Pending,Active,445,2027-01-01
+M1636,46,Male,NY,Medicare Advantage,Healthfirst,2026-01-24,Ineligible,Active,138,2026-08-20
+M1637,55,Male,NY,Medigap,WellCare,2026-02-08,Pending,Active,339,2026-10-24
+M1638,80,Female,NY,Commercial,Aetna,2025-01-06,Eligible,Active,151,2026-01-05
+M1639,85,Female,NY,Part D,,2025-09-14,Ineligible,Pending,33,2026-06-22
+M1640,74,Male,NY,Medicare Advantage,WellCare,2026-01-03,Eligible,Pending,10,2026-12-30
+M1641,60,Female,NY,Medicare Advantage,WellCare,2025-05-02,Ineligible,Terminated,32,2026-03-18
+M1642,69,Other,NY,Part D,Healthfirst,2025-05-10,Eligible,Active,16,2026-03-14
+M1643,19,Male,NY,Medigap,UnitedHealthcare,2025-06-06,Eligible,Active,321,2026-01-19
+M1644,72,Other,NY,Medicaid,Fidelis Care,2025-07-13,Pending,Active,0,2026-06-09
+M1645,53,Female,NY,Part D,MetroPlus,2025-02-22,Ineligible,Active,38,2026-01-02
+M1646,83,Female,NY,Medigap,Aetna,2025-12-26,Ineligible,Active,110,2026-08-26
+M1329,78,Other,NY,Medicaid,Aetna,2026-01-08,Eligible,Terminated,0,2026-08-04
+M1648,60,Male,NY,Commercial,Aetna,2025-10-10,Eligible,Active,422,2026-07-15
+M1649,42,Male,NY,Medicaid,Fidelis Care,2025-11-05,Pending,Active,0,2026-06-24
+M1650,50,Other,NY,Medigap,UnitedHealthcare,2025-05-01,Ineligible,Terminated,302,2025-11-14
+M1651,34,Other,NY,Medicaid,WellCare,2026-02-12,Pending,Active,0,2026-12-25
+M1652,89,Male,NY,Commercial,,2026-08-09,Eligible,Terminated,333,2027-08-02
+M1653,51,Female,NY,Medigap,Fidelis Care,2025-08-18,Ineligible,Active,341,2026-04-15
+M1654,52,Female,NY,Medicare Advantage,MetroPlus,2025-01-02,Pending,Pending,21,2025-12-09
+M1655,51,Male,NY,Commercial,Healthfirst,2025-01-11,Pending,Active,231,2025-09-04
+M1656,31,Other,NY,Part D,Aetna,2026-10-12,Ineligible,Pending,36,2027-06-01
+M1657,68,Female,NY,Part D,UnitedHealthcare,2025-07-05,Eligible,Terminated,33,2026-02-15
+M1658,38,Male,NY,Commercial,MetroPlus,2025-09-09,Ineligible,Terminated,170,2026-08-20
+M1659,30,Female,NY,Medicaid,WellCare,2025-05-16,Ineligible,Terminated,0,2025-12-03
+M1660,19,Female,NY,Commercial,Aetna,2025-03-29,Pending,Active,257,2026-01-25
+M1661,25,Male,NY,Commercial,Healthfirst,2025-10-31,,Active,112,2026-08-13
+M1662,63,Female,NY,Part D,WellCare,2025-04-26,Eligible,Pending,55,2025-11-20
+M1663,64,Female,NY,Medicaid,MetroPlus,2025-12-09,Ineligible,Terminated,0,2026-11-27
+M1664,54,Female,NY,Medigap,WellCare,2025-09-29,Eligible,Active,299,2026-09-26
+M1665,67,Male,NY,Medicaid,UnitedHealthcare,2025-10-13,Eligible,Pending,0,2026-07-02
+M1666,79,Male,NY,Commercial,Aetna,2026-11-01,Ineligible,Terminated,373,2027-08-06
+M1667,47,Other,NY,Part D,WellCare,2025-08-13,,Active,56,2026-04-10
+M1668,32,Male,NY,Medigap,MetroPlus,2025-05-28,Ineligible,Active,114,2026-04-14
+M1669,36,Female,NY,Part D,WellCare,2026-08-19,Eligible,Pending,28,2027-07-17
+M1670,71,Female,NY,Part D,WellCare,2025-11-03,Ineligible,Terminated,98,2026-11-02
+M1671,25,Female,NY,Commercial,Fidelis Care,2026-02-10,Ineligible,Pending,392,2027-01-30
+M1672,72,Male,NY,Medicaid,MetroPlus,2026-02-15,Ineligible,Terminated,0,2026-10-09
+M1673,27,Male,NY,Part D,WellCare,2026-01-25,Pending,Pending,23,2026-10-27
+M1674,60,Male,NY,Medicare Advantage,Healthfirst,2025-01-12,Eligible,Terminated,8,2025-09-28
+M1675,23,Male,NY,Medicaid,Healthfirst,2025-01-09,Ineligible,Pending,0,2025-09-18
+M1676,34,Female,NY,Medigap,WellCare,2026-05-30,Eligible,Pending,222,2027-01-03
+M1677,55,Other,NY,Part D,WellCare,2025-08-26,Pending,Terminated,30,2026-08-15
+M1678,84,Male,NY,Part D,Aetna,2026-10-01,Eligible,Terminated,59,2027-07-18
+M1679,27,Other,NY,Part D,Healthfirst,2025-11-13,Ineligible,Pending,31,2026-06-03
+M1680,53,Male,NY,Medicaid,WellCare,2025-09-22,Ineligible,Active,0,2026-05-25
+M1681,80,Male,NY,Part D,Fidelis Care,2025-05-13,Pending,Pending,20,2026-03-20
+M1682,51,Other,NY,Medicaid,WellCare,2025-09-08,Eligible,Active,0,2026-07-28
+M1683,69,Female,NY,Part D,WellCare,2026-04-23,Ineligible,Active,23,2027-03-05
+M1684,73,Male,NY,Medicaid,Fidelis Care,2026-05-03,Eligible,Pending,0,2027-02-23
+M1685,22,Male,NY,Medicaid,Aetna,2026-04-30,Eligible,Terminated,0,2026-12-20
+M1686,40,Female,NY,Medigap,Aetna,2026-04-08,Eligible,Pending,147,2027-02-16
+M1687,72,Male,NY,Medicare Advantage,UnitedHealthcare,2026-07-03,Pending,Terminated,146,2027-02-09
+M1688,43,Other,NY,Commercial,Aetna,2025-11-21,Eligible,Pending,158,2026-09-14
+M1689,51,Female,NY,Part D,MetroPlus,2026-10-17,Eligible,Active,63,2027-05-09
+M1690,66,Female,NY,Medicare Advantage,Fidelis Care,2026-01-15,Ineligible,Terminated,31,2026-07-18
+M1691,76,Male,NY,Medigap,UnitedHealthcare,2025-12-10,Ineligible,Active,241,2026-07-23
+M1692,66,Other,NY,Part D,WellCare,2025-04-12,Eligible,Terminated,62,2025-11-04
+M1693,87,Male,NY,Commercial,Healthfirst,2026-03-07,Pending,Active,340,2026-12-28
+M1694,77,Other,NY,Part D,Aetna,2026-06-04,Ineligible,Pending,96,2027-05-18
+M1695,71,Female,NY,Medicare Advantage,Fidelis Care,2026-09-07,Pending,Active,142,2027-04-18
+M1696,68,Other,NY,Part D,WellCare,2025-06-27,Pending,Active,22,2026-03-15
+M1697,33,Male,NY,Medigap,MetroPlus,2025-07-28,,Terminated,139,2026-01-30
+M1698,28,Female,NY,Medicare Advantage,WellCare,2026-01-02,Eligible,Terminated,62,2026-12-15
+M1699,66,Other,NY,Medicaid,MetroPlus,2026-10-16,Eligible,Terminated,0,2027-05-10
+M1700,51,Female,NY,Medicaid,Aetna,2025-08-01,Eligible,Pending,0,2026-06-02
+M1701,71,Male,NY,Part D,MetroPlus,2025-07-02,Pending,Active,53,2026-06-08
+M1702,105,Female,NY,Medicare Advantage,Fidelis Care,2026-06-09,Ineligible,Active,7,2027-01-30
+M1703,34,Male,NY,Medicare Advantage,Aetna,2026-10-30,Ineligible,Pending,49,2027-09-01
+M1704,53,Female,NY,Commercial,Fidelis Care,2025-07-30,Ineligible,Pending,405,2026-05-30
+M1705,31,Male,NY,Medicare Advantage,Aetna,2025-03-07,Pending,Pending,75,2025-09-11
+M1706,85,Female,NY,Medicaid,Aetna,2025-07-10,Eligible,Pending,0,2026-01-24
+M1707,19,Female,NY,Medigap,Fidelis Care,2025-08-27,Ineligible,Terminated,155,2026-06-01
+M1708,27,Other,NY,Part D,UnitedHealthcare,2025-11-24,Ineligible,Pending,63,2026-06-04
+M1709,59,Female,NY,Commercial,Healthfirst,2026-08-13,Ineligible,Pending,118,2027-06-07
+M1710,23,Female,NY,Medicaid,UnitedHealthcare,2025-10-09,Ineligible,Pending,0,2026-07-04
+M1711,56,Male,NY,Part D,Healthfirst,2026-09-25,Eligible,Active,23,2027-05-20
+M1712,73,Female,NY,Medicare Advantage,Aetna,2026-07-05,Eligible,Active,28,2027-06-26
+M1713,51,Other,NY,Part D,MetroPlus,2026-08-21,Ineligible,Terminated,62,2027-03-21
+M1714,84,Other,NY,Part D,Aetna,2026-05-10,Ineligible,Pending,81,2027-01-12
+M1715,44,Female,NY,Part D,Healthfirst,2026-04-25,Ineligible,Active,85,2026-12-09
+M1716,58,Male,NY,Part D,Fidelis Care,2025-05-14,Ineligible,Terminated,75,2026-02-11
+M1717,26,Female,NY,Medigap,Fidelis Care,2025-05-31,Pending,Active,328,2025-12-24
+M1718,78,Male,NY,Medigap,Fidelis Care,2026-03-18,Pending,Pending,113,2026-12-24
+M1719,24,Other,NY,Part D,MetroPlus,2026-09-01,Ineligible,Active,97,2027-08-02
+M1720,32,Female,NY,Medicaid,MetroPlus,2025-04-14,Pending,Pending,0,2026-03-18
+M1721,52,Female,NY,Medicare Advantage,Aetna,2025-10-22,Eligible,Terminated,159,2026-05-14
+M1722,48,Other,NY,Medicaid,Aetna,2025-05-26,Ineligible,Active,0,2026-05-11
+M1723,27,Female,NY,Commercial,UnitedHealthcare,2026-05-16,Eligible,Active,390,2027-03-12
+M1724,47,Female,NY,Medicare Advantage,Healthfirst,2025-12-10,Pending,Pending,64,2026-09-05
+M1725,63,Male,NY,Commercial,Fidelis Care,2025-10-04,Eligible,Pending,212,2026-09-12
+M1726,81,Other,NY,Part D,WellCare,2026-01-22,Pending,Pending,77,2026-09-29
+M1727,62,Male,NY,Commercial,Aetna,2025-02-12,Ineligible,Active,321,2026-02-06
+M1728,62,Female,NY,Part D,MetroPlus,2025-06-03,Pending,Active,48,2026-02-12
+M1729,55,Female,NY,Medicare Advantage,Fidelis Care,2026-05-16,Ineligible,Active,12,2027-03-02
+M1730,54,Other,NY,Commercial,Healthfirst,2025-05-27,Ineligible,Active,248,2026-01-12
+M1731,63,Other,NY,Part D,Healthfirst,2025-11-06,Pending,Pending,84,2026-06-18
+M1732,50,Other,NY,Medicare Advantage,Healthfirst,2026-10-06,Ineligible,Pending,24,2027-05-20
+M1733,58,Other,NY,Medigap,UnitedHealthcare,2026-02-25,Eligible,Pending,122,2027-01-14
+M1734,56,Other,NY,Commercial,Fidelis Care,2026-08-03,Ineligible,Terminated,103,2027-02-12
+M1735,84,Female,NY,Medicaid,WellCare,2026-09-01,Pending,Pending,0,2027-05-13
+M1736,83,Female,NY,Medicare Advantage,Fidelis Care,2026-05-23,Pending,Pending,160,2027-05-10
+M1737,18,Other,NY,Medicare Advantage,Healthfirst,2025-05-04,Eligible,Active,129,2026-01-02
+M1738,33,Male,NY,Medicare Advantage,Fidelis Care,2026-09-20,Pending,Active,162,2027-09-03
+M1739,48,Other,NY,Commercial,UnitedHealthcare,2025-04-13,Ineligible,Pending,297,2026-02-13
+M1740,71,Female,NY,Medicaid,Healthfirst,2025-01-12,Pending,Terminated,0,2025-07-19
+M1741,63,Male,NY,Part D,MetroPlus,2026-05-31,Pending,Active,32,2027-05-26
+M1742,61,Female,NY,Medigap,WellCare,2026-02-08,Ineligible,Pending,255,2027-01-19
+M1743,82,Other,NY,Medigap,Aetna,2026-08-18,Ineligible,Active,318,2027-07-22
+M1744,31,Other,NY,Part D,MetroPlus,2025-08-31,Pending,Pending,18,2026-04-12
+M1745,22,Female,NY,Part D,Fidelis Care,2025-01-31,Eligible,Pending,27,2025-10-20
+M1746,43,Male,NY,Part D,MetroPlus,2025-06-15,Eligible,Active,90,2026-04-26
+M1747,22,Female,NY,Medigap,Fidelis Care,2025-03-15,Pending,Terminated,264,2026-03-04
+M1748,44,Male,NY,Commercial,Fidelis Care,2025-05-22,Ineligible,Active,391,2026-03-10
+M1749,56,Male,NY,Medicare Advantage,Fidelis Care,2025-08-18,Ineligible,Pending,17,2026-04-29
+M1750,54,Other,NY,Medicare Advantage,Fidelis Care,2026-02-13,Pending,Terminated,120,2026-12-29
+M1751,21,Male,NY,Medigap,Healthfirst,2026-07-15,Pending,Active,160,2027-04-05
+M1752,22,Female,NY,Part D,Fidelis Care,2026-07-19,Ineligible,Active,14,2027-02-17
+M1753,62,Male,NY,Medicare Advantage,Healthfirst,2025-07-20,Pending,Active,141,2026-04-23
+M1754,66,Male,NY,Part D,Healthfirst,2026-09-23,Ineligible,Pending,17,2027-06-24
+M1755,19,Other,NY,Commercial,Healthfirst,2025-09-13,Eligible,Active,244,2026-03-31
+M1756,49,Female,NY,Commercial,WellCare,2025-03-20,Eligible,Terminated,282,2026-02-02
+M1757,74,Male,NY,Commercial,WellCare,2025-10-01,Pending,Pending,310,2026-08-15
+M1758,53,Female,NY,Commercial,WellCare,2025-05-06,Eligible,Terminated,325,2025-12-08
+M1759,32,Female,NY,Medigap,UnitedHealthcare,2025-03-28,Ineligible,Pending,198,2026-02-27
+M1760,66,Male,NY,Commercial,Aetna,2025-12-23,Ineligible,Pending,485,2026-11-23
+M1761,61,Other,NY,Part D,WellCare,2025-02-28,Ineligible,Terminated,46,2026-01-15
+M1762,77,Other,NY,Commercial,Aetna,2026-01-26,Eligible,Pending,449,2026-09-23
+M1763,49,Male,NY,Medigap,Healthfirst,2026-01-06,Pending,Terminated,103,2026-09-07
+M1764,59,Female,NY,Part D,,2025-02-07,Pending,Active,62,2025-12-06
+M1765,53,Other,NY,Medigap,UnitedHealthcare,2025-10-10,Eligible,Active,137,2026-08-12
+M1766,47,Female,NY,Medicare Advantage,UnitedHealthcare,2025-02-12,Eligible,Pending,65,2025-10-08
+M1767,63,Female,NY,Commercial,Healthfirst,2026-03-31,Eligible,Terminated,290,2026-10-16
+M1768,27,Male,NY,Medicare Advantage,Fidelis Care,2025-12-10,Ineligible,Pending,159,2026-11-21
+M1769,55,Other,NY,Medicaid,MetroPlus,2026-06-08,Pending,Active,0,2027-04-14
+M1770,37,Other,NY,Medicaid,MetroPlus,2026-08-12,Pending,Terminated,0,2027-05-26
+M1771,85,Male,NY,Medigap,Fidelis Care,2025-09-07,Eligible,Terminated,348,2026-06-06
+M1772,70,Male,NY,Commercial,Aetna,2026-09-12,Eligible,Active,375,2027-06-26
+M1773,35,Male,NY,Medigap,Healthfirst,2026-06-02,Ineligible,Active,330,2027-04-25
+M1774,39,Male,NY,Commercial,UnitedHealthcare,2025-05-10,Eligible,Active,167,2026-02-24
+M1775,67,Male,NY,Medicare Advantage,Fidelis Care,2025-10-28,Pending,Active,184,2026-07-21
+M1776,63,Male,NY,Part D,UnitedHealthcare,2026-05-04,Pending,Terminated,20,2026-12-16
+M1777,65,Male,NY,Part D,MetroPlus,2026-08-26,Eligible,Pending,16,2027-03-18
+M1778,83,Male,NY,Medigap,Aetna,2025-05-27,Ineligible,Terminated,325,2026-01-15
+M1779,54,Male,NY,Medigap,MetroPlus,2025-10-23,Pending,Active,270,2026-06-26
+M1780,88,Female,NY,Medicaid,Healthfirst,2026-07-07,Eligible,Active,0,2027-02-21
+M1781,72,Other,NY,Medicare Advantage,Aetna,2025-05-03,Ineligible,Active,71,2026-02-17
+M1782,63,Other,NY,Medicare Advantage,Aetna,2025-12-10,Pending,Active,180,2026-11-16
+M1783,22,Other,NY,Commercial,Fidelis Care,2026-10-04,,Active,400,2027-09-11
+M1784,43,Female,NY,Part D,WellCare,2025-05-15,Pending,Terminated,37,2025-12-03
+M1068,44,Female,NY,Part D,Fidelis Care,2026-08-21,Ineligible,Active,48,2027-05-17
+M1786,80,Other,NY,Part D,Fidelis Care,2025-04-09,Ineligible,Pending,41,2025-12-18
+M1787,77,Other,NY,Medicaid,UnitedHealthcare,2026-05-11,Pending,Active,0,2027-03-12
+M1788,45,Male,NY,Medicaid,Aetna,2025-11-22,Ineligible,Active,0,2026-09-11
+M1789,61,Female,NY,Medigap,MetroPlus,2025-06-20,Eligible,Terminated,256,2026-05-26
+M1790,20,Female,NY,Part D,WellCare,2025-12-28,Eligible,Terminated,36,2026-11-14
+M1791,38,Male,NY,Medicare Advantage,MetroPlus,2025-12-06,Pending,Active,9,2026-10-23
+M1792,85,Male,NY,Part D,Aetna,2025-08-24,Eligible,Terminated,25,2026-08-15
+M1793,69,Other,NY,Medigap,Healthfirst,2026-03-02,Pending,Active,288,2027-01-14
+M1794,57,Male,NY,Commercial,Aetna,2025-07-27,Pending,Pending,319,2026-07-09
+M1795,89,Male,NY,Commercial,UnitedHealthcare,2026-05-24,Pending,Pending,214,2027-02-23
+M1796,47,Male,NY,Commercial,Aetna,2026-10-08,Pending,Pending,403,2027-04-30
+M1797,78,Other,NY,Medicare Advantage,UnitedHealthcare,2025-11-15,Eligible,Terminated,153,2026-06-21
+M1798,44,Male,NY,Commercial,WellCare,2026-04-18,Pending,Terminated,141,2027-02-23
+M1799,27,Female,NY,Medicare Advantage,Healthfirst,2026-03-25,Eligible,Pending,43,2026-10-20
+M1800,35,Other,NY,Part D,Aetna,2025-10-29,Ineligible,Terminated,57,2026-10-17
+M1801,55,Female,NY,Commercial,Aetna,2025-09-15,Ineligible,Terminated,169,2026-05-06
+M1802,105,Female,NY,Medicare Advantage,Healthfirst,2025-07-12,Pending,Active,15,2026-02-01
+M1803,26,Other,NY,Medicare Advantage,Healthfirst,2025-10-09,Pending,Pending,159,2026-07-25
+M1804,89,Other,NY,Medicare Advantage,MetroPlus,2025-08-10,Pending,Terminated,150,2026-04-14
+M1805,53,Other,NY,Commercial,UnitedHealthcare,2025-01-03,Eligible,Terminated,175,2025-08-26
+M1806,18,Female,NY,Medicare Advantage,UnitedHealthcare,2026-04-29,Eligible,Pending,96,2027-03-03
+M1807,63,Other,NY,Medigap,Fidelis Care,2025-06-20,Pending,Pending,243,2026-02-26
+M1808,50,Other,NY,Part D,MetroPlus,2026-01-10,Ineligible,Active,88,2026-12-27
+M1809,42,Female,NY,Medicaid,Aetna,2025-01-06,Eligible,Pending,0,2025-09-27
+M1810,52,Male,NY,Part D,WellCare,2025-10-08,Eligible,Pending,87,2026-08-30
+M1811,78,Other,NY,Commercial,Healthfirst,2026-09-20,Pending,Active,142,2027-04-27
+M1812,25,Other,NY,Medicaid,Fidelis Care,2025-07-18,Ineligible,Pending,0,2026-01-18
+M1813,64,Other,NY,Part D,WellCare,2025-03-08,Eligible,Active,32,2026-01-10
+M1814,43,Male,NY,Medicare Advantage,Healthfirst,2026-07-29,Ineligible,Terminated,22,2027-04-22
+M1815,32,Female,NY,Medicaid,Fidelis Care,2025-01-21,Eligible,Pending,0,2025-07-22
+M1816,49,Other,NY,Medicare Advantage,WellCare,2025-02-24,Eligible,Terminated,80,2025-11-04
+M1817,52,Female,NY,Medigap,UnitedHealthcare,2026-05-17,Ineligible,Terminated,215,2027-02-14
+M1818,39,Other,NY,Part D,Fidelis Care,2026-03-21,Ineligible,Terminated,74,2027-03-10
+M1819,52,Female,NY,Medigap,Aetna,2025-04-29,Eligible,Pending,250,2026-04-05
+M1820,22,Female,NY,Medigap,Healthfirst,2026-05-02,Eligible,Pending,178,2027-04-12
+M1821,20,Other,NY,Part D,WellCare,2026-02-13,Ineligible,Terminated,53,2026-10-13
+M1822,23,Female,NY,Commercial,UnitedHealthcare,2026-08-15,Eligible,Pending,405,2027-02-18
+M1823,43,Other,NY,Medicare Advantage,Aetna,2025-02-25,Eligible,Pending,101,2025-11-11
+,36,Female,NY,Medigap,MetroPlus,2025-07-28,Eligible,Terminated,316,2026-07-28
+,38,Male,NY,Commercial,WellCare,2026-04-29,Pending,Active,298,2027-02-21
+M1826,35,Male,NY,Medigap,WellCare,2026-09-04,Ineligible,Terminated,348,2027-03-21
+M1827,40,Male,NY,Medigap,Healthfirst,2026-02-12,Eligible,Active,111,2027-01-23
+M1828,61,Female,NY,Part D,Aetna,2026-05-08,Eligible,Terminated,76,2027-02-19
+M1829,28,Other,NY,Medicaid,UnitedHealthcare,2025-01-13,Pending,Terminated,0,2025-08-13
+M1830,69,Female,NY,Medigap,WellCare,2026-09-11,Pending,Pending,282,2027-07-03
+M1831,64,Female,NY,Part D,UnitedHealthcare,2025-03-23,Pending,Active,75,2025-12-14
+M1832,76,Male,NY,Medigap,UnitedHealthcare,2025-02-21,Ineligible,Pending,272,2026-02-11
+M1833,87,Male,NY,Medigap,UnitedHealthcare,2026-10-14,Ineligible,Terminated,289,2027-05-10
+M1834,86,Other,NY,Medicare Advantage,UnitedHealthcare,2025-12-20,Pending,Terminated,134,2026-12-11
+M1835,59,Female,NY,Commercial,WellCare,2025-04-14,Eligible,Terminated,483,2026-04-14
+M1836,41,Male,NY,Medicaid,UnitedHealthcare,2025-07-16,Pending,Active,0,2026-03-30
+M1837,78,Male,NY,Medigap,MetroPlus,2025-02-16,Pending,Active,204,2025-09-30
+M1838,34,Male,NY,Commercial,WellCare,2025-08-15,Ineligible,Terminated,247,2026-08-11
+M1839,76,Other,NY,Commercial,UnitedHealthcare,2026-07-26,Ineligible,Pending,177,2027-04-19
+M1840,44,Female,NY,Part D,Healthfirst,2026-08-09,Ineligible,Pending,20,2027-07-16
+M1841,65,Male,NY,Part D,Healthfirst,2026-08-22,Pending,Active,46,2027-05-19
+M1842,48,Other,NY,Medicare Advantage,Healthfirst,2025-08-12,Pending,Active,196,2026-03-08
+M1843,69,Male,NY,Medicare Advantage,Fidelis Care,2026-01-07,Pending,Terminated,81,2026-12-23
+M1844,46,Male,NY,Part D,UnitedHealthcare,2025-07-01,Pending,Pending,93,2025-12-28
+M1845,67,Male,NY,Part D,WellCare,2025-08-18,Pending,Terminated,83,2026-07-22
+M1846,59,Female,NY,Commercial,WellCare,2026-01-15,Pending,Terminated,198,2026-12-14
+M1847,65,Female,NY,Medicare Advantage,WellCare,2025-11-27,Eligible,Pending,117,2026-06-11
+M1848,48,Male,NY,Commercial,Fidelis Care,2025-06-13,,Active,449,2026-06-12
+M1849,78,Female,NY,Part D,WellCare,2026-09-14,Pending,Pending,17,2027-07-27
+M1850,23,Other,NY,Commercial,UnitedHealthcare,2025-05-08,Pending,Active,469,2026-01-10
+M1851,61,Female,NY,Part D,Healthfirst,2025-03-17,Ineligible,Pending,53,2026-03-13
+M1852,75,Other,NY,Medigap,MetroPlus,2025-10-23,Pending,Pending,178,2026-07-24
+M1853,57,Male,NY,Medigap,WellCare,2026-09-15,Ineligible,Active,317,2027-06-20
+M1854,19,Other,NY,Commercial,Fidelis Care,2026-09-26,Pending,Terminated,260,2027-06-21
+M1855,80,Other,NY,Part D,UnitedHealthcare,2025-03-08,Eligible,Pending,87,2025-11-22
+M1856,43,Male,NY,Commercial,Healthfirst,2026-06-21,Ineligible,Pending,420,2027-02-07
+M1857,26,Other,NY,Commercial,Healthfirst,2026-06-20,Pending,Terminated,225,2027-02-20
+M1858,40,Other,NY,Medigap,Healthfirst,2025-03-07,Pending,Active,158,2025-10-06
+M1859,79,Other,NY,Medicaid,WellCare,2026-05-05,Ineligible,Terminated,0,2026-11-22
+M1860,56,Other,NY,Part D,Healthfirst,2026-03-30,Pending,Terminated,68,2026-11-14
+M1861,70,Male,NY,Medicare Advantage,UnitedHealthcare,2026-10-23,Eligible,Terminated,143,2027-09-04
+M1862,32,Female,NY,Part D,Fidelis Care,2025-06-17,Pending,Pending,53,2026-04-03
+M1863,41,Female,NY,Medicare Advantage,Fidelis Care,2026-06-28,Ineligible,Active,146,2027-06-18
+M1864,42,Female,NY,Medicare Advantage,MetroPlus,2026-06-13,Pending,Terminated,68,2027-05-26
+M1865,56,Male,NY,Medigap,WellCare,2025-11-12,,Pending,114,2026-08-19
+M1866,35,Male,NY,Medicaid,MetroPlus,2025-09-20,Eligible,Pending,0,2026-06-22
+M1867,43,Other,NY,Commercial,Aetna,2025-09-06,Ineligible,Terminated,340,2026-09-06
+M1868,67,Other,NY,Part D,Fidelis Care,2025-03-02,Ineligible,Pending,66,2026-02-08
+M1869,35,Female,NY,Medigap,WellCare,2025-06-05,Ineligible,Terminated,122,2026-05-01
+M1870,87,Male,NY,Commercial,Aetna,2025-05-24,Pending,Pending,284,2025-12-07
+M1871,45,Male,NY,Medicare Advantage,Aetna,2025-09-23,Eligible,Pending,109,2026-03-27
+M1872,24,Female,NY,Commercial,Fidelis Care,2025-02-02,Pending,Terminated,270,2025-10-23
+M1873,29,Female,NY,Commercial,Fidelis Care,2025-03-31,Pending,Active,484,2026-01-24
+M1874,53,Other,NY,Medicare Advantage,Healthfirst,2026-08-13,Pending,Pending,5,2027-06-24
+M1875,67,Female,NY,Medigap,Aetna,2026-08-22,Pending,Terminated,151,2027-05-12
+M1876,63,Other,NY,Commercial,MetroPlus,2025-07-05,Pending,Active,499,2026-05-17
+M1877,26,Male,NY,Medicare Advantage,MetroPlus,2026-03-11,Eligible,Active,35,2026-11-05
+M1878,33,Male,NY,Medicaid,WellCare,2025-08-02,Ineligible,Active,0,2026-05-23
+M1879,33,Female,NY,Commercial,WellCare,2025-06-16,Ineligible,Pending,483,2026-01-12
+M1880,44,Other,NY,Medigap,Fidelis Care,2026-04-13,Ineligible,Active,190,2027-01-15
+M1881,26,Other,NY,Medigap,WellCare,2026-10-22,Eligible,Pending,286,2027-08-18
+M1882,36,Female,NY,Commercial,Fidelis Care,2026-04-27,Pending,Terminated,438,2026-11-08
+M1883,38,Female,NY,Commercial,WellCare,2025-07-05,Eligible,Active,256,2026-01-29
+M1884,51,Female,NY,Medicaid,UnitedHealthcare,2025-05-28,Pending,Terminated,0,2025-12-05
+M1885,30,Female,NY,Medicaid,Healthfirst,2026-05-03,Pending,Terminated,0,2027-02-13
+,78,Male,NY,Medicare Advantage,Fidelis Care,2026-09-21,Ineligible,Terminated,50,2027-04-13
+M1887,36,Female,NY,Medicaid,Aetna,2025-04-18,Eligible,Pending,0,2025-12-18
+M1888,84,Male,NY,Medicare Advantage,Aetna,2026-08-17,Pending,Pending,161,2027-02-21
+M1889,41,Other,NY,Medicaid,MetroPlus,2025-11-27,Ineligible,Active,0,2026-09-26
+M1890,69,Female,NY,Part D,Fidelis Care,2025-10-14,Ineligible,Active,42,2026-08-21
+M1891,88,Female,NY,Medigap,Aetna,2026-01-10,Pending,Active,349,2026-07-15
+M1892,88,Female,NY,Medigap,UnitedHealthcare,2025-03-26,Eligible,Terminated,149,2026-01-29
+M1893,20,Other,NY,Medigap,MetroPlus,2026-06-28,Ineligible,Terminated,342,2027-05-10
+M1894,38,Female,NY,Commercial,WellCare,2026-09-17,Ineligible,Pending,251,2027-05-06
+M1895,71,Male,NY,Medigap,,2025-09-15,Ineligible,Terminated,256,2026-09-01
+M1896,70,Male,NY,Medicare Advantage,MetroPlus,2025-06-13,Pending,Pending,18,2026-03-20
+M1897,35,Female,NY,Commercial,MetroPlus,2025-05-26,Eligible,Terminated,259,2026-02-13
+M1898,78,Male,NY,Medigap,Fidelis Care,2026-04-11,Ineligible,Active,197,2027-04-10
+M1899,77,Female,NY,Part D,MetroPlus,2025-04-01,Pending,Active,95,2026-03-01
+M1900,73,Other,NY,Medicaid,Aetna,2025-10-10,Pending,Terminated,0,2026-09-18
+M1901,28,Other,NY,Part D,UnitedHealthcare,2026-03-21,Pending,Terminated,82,2026-10-13
+M1902,66,Female,NY,Commercial,WellCare,2026-08-13,Ineligible,Terminated,409,2027-04-11
+M1903,23,Male,NY,Part D,Fidelis Care,2026-02-13,Pending,Terminated,13,2027-01-19
+M1904,60,Male,NY,Medicaid,Aetna,2025-12-19,Ineligible,Active,0,2026-08-19
+M1905,51,Female,NY,Medicare Advantage,Fidelis Care,2026-02-15,Ineligible,Pending,90,2026-09-27
+M1906,47,Male,NY,Medicaid,Healthfirst,2025-11-17,Eligible,Active,0,2026-10-26
+M1907,62,Male,NY,Medigap,MetroPlus,2025-04-25,Pending,Terminated,175,2026-01-09
+M1908,68,Female,NY,Medicare Advantage,WellCare,2026-02-19,Pending,Pending,101,2026-09-24
+M1909,55,Female,NY,Medigap,UnitedHealthcare,2025-09-09,Ineligible,Active,313,2026-08-25
+M1910,46,Female,NY,Medicare Advantage,MetroPlus,2026-09-19,Ineligible,Terminated,49,2027-07-08
+M1911,69,Male,NY,Medigap,Aetna,2025-09-27,Eligible,Pending,119,2026-06-27
+M1912,49,Other,NY,Medicare Advantage,Fidelis Care,2026-07-03,Eligible,Terminated,179,2027-06-02
+M1913,46,Other,NY,Medicaid,UnitedHealthcare,2026-03-23,Eligible,Terminated,0,2026-11-01
+M1914,79,Female,NY,Medicaid,Healthfirst,2025-10-10,Pending,Pending,0,2026-04-15
+M1915,68,Male,NY,Medigap,WellCare,2025-08-27,Ineligible,Terminated,350,2026-07-03
+M1916,18,Female,NY,Medigap,Healthfirst,2026-06-27,Pending,Terminated,298,2027-02-03
+M1917,41,Male,NY,Medicaid,Healthfirst,2026-08-11,Ineligible,Pending,0,2027-08-01
+M1918,61,Male,NY,Medigap,UnitedHealthcare,2026-05-27,Ineligible,Pending,265,2027-01-28
+M1919,30,Female,NY,Commercial,Fidelis Care,2026-01-18,,Pending,296,2026-07-17
+M1920,65,Female,NY,Medicare Advantage,UnitedHealthcare,2025-08-12,Pending,Terminated,95,2026-03-04
+M1921,40,Male,NY,Medicaid,Fidelis Care,2025-05-04,Ineligible,Terminated,0,2026-01-18
+M1922,30,Other,NY,Medicare Advantage,Aetna,2026-07-16,Eligible,Active,86,2027-05-06
+M1923,80,Male,NY,Medicaid,UnitedHealthcare,2026-08-29,Eligible,Pending,0,2027-07-08
+M1924,86,Other,NY,Medicare Advantage,MetroPlus,2025-07-22,Ineligible,Pending,21,2026-06-27
+M1925,59,Other,NY,Part D,Aetna,2025-02-26,Eligible,Pending,85,2025-09-04
+M1926,40,Other,NY,Medicaid,Healthfirst,2026-01-30,Eligible,Terminated,0,2026-12-13
+M1927,85,Other,NY,Medigap,Healthfirst,2025-04-12,Eligible,Active,282,2025-11-25
+M1928,19,Male,NY,Medicare Advantage,Healthfirst,2025-01-05,Ineligible,Pending,58,2025-12-19
+M1929,23,Other,NY,Medicare Advantage,Aetna,2026-03-09,Pending,Terminated,188,2027-03-05
+M1930,19,Male,NY,Part D,MetroPlus,2026-05-15,Pending,Active,99,2026-11-13
+M1931,46,Female,NY,Medicaid,UnitedHealthcare,2026-07-04,Pending,Terminated,0,2027-03-06
+M1932,54,Male,NY,Medicaid,UnitedHealthcare,2025-07-26,Ineligible,Terminated,0,2026-06-13
+M1933,31,Female,NY,Part D,WellCare,2025-09-05,Ineligible,Pending,86,2026-06-06
+M1934,82,Female,NY,Medicare Advantage,Healthfirst,2025-06-06,Eligible,Active,164,2026-02-05
+M1935,55,Female,NY,Medicare Advantage,Aetna,2026-03-26,Eligible,Terminated,135,2027-01-12
+M1936,88,Female,NY,Medicaid,UnitedHealthcare,2025-01-18,Pending,Pending,0,2025-08-29
+M1937,15,Other,NY,Medicaid,Fidelis Care,2025-08-18,Pending,Active,0,2026-02-23
+M1938,67,Other,NY,Part D,WellCare,2026-05-18,Pending,Active,68,2027-02-10
+M1939,36,Other,NY,Medicare Advantage,UnitedHealthcare,2025-06-14,Ineligible,Active,10,2025-12-16
+M1940,87,Male,NY,Medicare Advantage,Aetna,2026-02-20,Ineligible,Pending,99,2026-12-03
+M1941,69,Other,NY,Medicare Advantage,WellCare,2025-07-19,Pending,Pending,140,2026-07-02
+M1942,65,Female,NY,Part D,Healthfirst,2026-04-09,Ineligible,Active,53,2027-03-14
+M1943,67,Male,NY,Medicare Advantage,Healthfirst,2026-01-31,Ineligible,Terminated,144,2026-09-12
+M1944,43,Male,NY,Part D,WellCare,2026-05-14,Pending,Active,96,2027-04-15
+M1945,15,Male,NY,Medicaid,Aetna,2025-06-04,Eligible,Pending,0,2026-02-17
+M1946,78,Female,NY,Medigap,Fidelis Care,2025-06-05,Pending,Pending,140,2026-01-01
+M1947,53,Female,NY,Medicaid,MetroPlus,2025-04-10,Ineligible,Pending,0,2025-11-10
+M1948,64,Other,NY,Commercial,Healthfirst,2026-08-04,Eligible,Active,190,2027-04-27
+M1949,68,Female,NY,Medicare Advantage,Aetna,2025-03-27,Eligible,Terminated,106,2026-01-27
+M1950,50,Male,NY,Commercial,Healthfirst,2025-06-20,Pending,Pending,321,2026-02-16
+M1951,76,Male,NY,Commercial,Fidelis Care,2026-08-11,Eligible,Pending,298,2027-05-15
+M1952,66,Other,NY,Part D,Aetna,2025-12-21,Eligible,Pending,20,2026-11-07
+M1953,28,Male,NY,Commercial,Healthfirst,2025-04-20,Ineligible,Terminated,221,2025-12-01
+M1954,19,Other,NY,Medigap,Fidelis Care,2026-08-20,Pending,Terminated,127,2027-06-13
+M1955,35,Other,NY,Medicaid,WellCare,2025-01-04,Eligible,Terminated,0,2025-12-25
+M1956,85,Female,NY,Part D,MetroPlus,2026-08-30,Ineligible,Active,20,2027-03-13
+M1957,36,Other,NY,Medicare Advantage,WellCare,2025-07-12,Eligible,Terminated,151,2026-03-31
+M1958,54,Male,NY,Medigap,,2025-09-15,Eligible,Pending,188,2026-04-24
+M1959,73,Other,NY,Part D,WellCare,2025-11-23,Pending,Terminated,18,2026-08-22
+M1960,58,Other,NY,Part D,Aetna,2025-11-17,Eligible,Active,98,2026-07-03
+M1961,77,Male,NY,Part D,UnitedHealthcare,2025-05-26,Ineligible,Active,50,2026-02-28
+M1962,37,Female,NY,Part D,WellCare,2025-06-04,Eligible,Pending,70,2026-01-17
+M1963,20,Female,NY,Medigap,Fidelis Care,2025-07-14,Ineligible,Active,224,2026-07-14
+M1964,31,Male,NY,Part D,MetroPlus,2026-05-22,,Pending,90,2027-03-04
+M1965,72,Other,NY,Medicare Advantage,Aetna,2025-05-12,,Pending,106,2026-03-09
+M1966,47,Male,NY,Part D,Fidelis Care,2025-12-06,Ineligible,Terminated,39,2026-07-06
+M1967,49,Male,NY,Medicaid,Healthfirst,2025-06-01,Pending,Terminated,0,2025-12-18
+M1968,52,Male,NY,Medicare Advantage,Aetna,2026-01-08,Ineligible,Terminated,0,2026-07-22
+M1969,79,Male,NY,Medigap,Aetna,2026-07-04,Eligible,Terminated,254,2027-06-14
+M1970,42,Other,NY,Medigap,UnitedHealthcare,2025-01-12,Eligible,Active,266,2025-09-01
+M1971,65,Female,NY,Part D,Fidelis Care,2026-03-31,Ineligible,Active,100,2026-10-24
+M1972,34,Female,NY,Medicaid,Aetna,2026-01-13,Ineligible,Terminated,0,2027-01-12
+M1973,40,Female,NY,Medigap,Fidelis Care,2026-06-08,Pending,Active,337,2027-06-06
+M1974,84,Other,NY,Medicare Advantage,Aetna,2025-12-13,Eligible,Terminated,15,2026-09-06
+M1975,68,Other,NY,Medicaid,UnitedHealthcare,2025-09-25,Pending,Active,0,2026-04-07
+M1976,46,Female,NY,Medicare Advantage,MetroPlus,2025-05-21,Ineligible,Terminated,101,2026-02-07
+M1977,81,Other,NY,Part D,Healthfirst,2025-02-06,,Terminated,20,2026-01-01
+M1978,39,Female,NY,Commercial,WellCare,2025-10-16,Pending,Active,486,2026-07-18
+M1979,59,Male,NY,Medicaid,UnitedHealthcare,2026-09-10,Pending,Active,0,2027-08-27
+M1980,31,Female,NY,Medicare Advantage,WellCare,2025-08-08,Ineligible,Terminated,160,2026-04-22
+M1981,50,Female,NY,Medigap,MetroPlus,2025-07-31,Ineligible,Pending,200,2026-07-30
+M1982,80,Other,NY,Medigap,WellCare,2025-09-12,Eligible,Terminated,112,2026-04-07
+M1983,18,Male,NY,Commercial,Healthfirst,2025-08-09,Pending,Active,243,2026-05-24
+M1984,22,Male,NY,Medicare Advantage,MetroPlus,2026-10-14,Eligible,Pending,44,2027-10-03
+M1985,48,Other,NY,Commercial,Healthfirst,2026-05-07,Eligible,Pending,447,2027-04-29
+M1986,73,Male,NY,Medicare Advantage,Fidelis Care,2025-03-06,Pending,Pending,51,2025-11-12
+M1987,52,Female,NY,Medicare Advantage,Healthfirst,2025-02-15,Pending,Pending,59,2025-12-03
+M1988,54,Other,NY,Medigap,UnitedHealthcare,2026-01-18,Pending,Active,182,2026-10-20
+M1989,40,Male,NY,Part D,Aetna,2026-05-22,Ineligible,Active,87,2027-03-02
+M1990,63,Male,NY,Commercial,MetroPlus,2025-12-18,Eligible,Terminated,423,2026-11-23
+M1991,35,Female,NY,Part D,UnitedHealthcare,2026-05-29,Eligible,Pending,80,2027-04-07
+M1992,47,Male,NY,Part D,WellCare,2026-01-18,Pending,Pending,38,2026-10-26
+M1993,31,Other,NY,Part D,WellCare,2025-07-12,Eligible,Active,98,2026-05-17
+M1994,69,Female,NY,Commercial,MetroPlus,2025-02-01,Eligible,Terminated,136,2025-09-22
+M1995,33,Male,NY,Part D,Fidelis Care,2026-02-02,Ineligible,Pending,91,2026-10-17
+M1996,80,Male,NY,Medigap,Aetna,2026-01-28,Ineligible,Terminated,325,2026-08-21
+M1997,80,Male,NY,Medicaid,Healthfirst,2026-07-11,Pending,Terminated,0,2027-03-10
+M1998,61,Male,NY,Medicaid,Fidelis Care,2026-04-08,,Active,0,2027-01-18
+M1999,21,Male,NY,Medicaid,UnitedHealthcare,2026-08-02,Pending,Pending,0,2027-06-15

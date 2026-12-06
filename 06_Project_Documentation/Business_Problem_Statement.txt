@@ -1,0 +1,48 @@
+# Healthcare Insurance Enrollment & Eligibility Analysis
+
+## 1. Business Problems
+
+Healthcare insurance organizations manage large amounts of member enrollment and eligibility information. Inaccurate or incomplete information can create operational challenges and affect enrollment reporting.
+
+This project focuses on five potential business problems:
+
+### Problem 1: Incomplete Member Information
+Some enrollment records may contain missing information, such as member IDs, enrollment dates, insurance carriers, or eligibility statuses.
+
+### Problem 2: Duplicate Member Records
+Duplicate member IDs may cause inaccurate enrollment counts and unreliable reporting.
+
+### Problem 3: Eligibility Status Inconsistencies
+Some records may have missing, incorrect, or inconsistent eligibility statuses, making it difficult to understand the actual enrollment situation.
+
+### Problem 4: Limited Enrollment Visibility
+Management may have difficulty identifying which insurance plans and carriers have the highest enrollment.
+
+### Problem 5: Lack of Enrollment Trend Reporting
+Without proper reporting, management may struggle to identify monthly enrollment patterns and changes over time.
+
+## 2. Business Impact
+
+These potential problems can lead to:
+- Inaccurate enrollment reports.
+- Additional manual work to correct records.
+- Delays in reviewing incomplete applications.
+- Difficulty monitoring insurance enrollment.
+- Limited visibility into business performance.
+
+## 3. Proposed Solutions
+
+This project will use Excel, SQL, Python, and Power BI to:
+
+1. Identify and correct data-quality issues.
+2. Detect missing and duplicate records.
+3. Analyze eligibility and coverage statuses.
+4. Compare enrollment across insurance plans and carriers.
+5. Track monthly enrollment trends.
+6. Develop an interactive dashboard for management.
+
+## 4. Expected Business Value
+
+The project aims to improve enrollment reporting accuracy, identify potential data-quality issues, and provide useful insights that support better healthcare insurance operations and decision-making.
+
+Note: These are hypothetical business problems used for this portfolio project. The analysis will use fictional data, not actual insurance company records.

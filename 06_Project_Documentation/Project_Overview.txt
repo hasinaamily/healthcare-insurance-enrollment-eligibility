@@ -1,0 +1,53 @@
+# Healthcare Insurance Enrollment & Eligibility Analysis
+
+## Project Overview
+
+This project analyzes fictional healthcare insurance enrollment data to understand member enrollment patterns, eligibility status, insurance plan distribution, and data quality.
+
+## Business Problem
+
+Healthcare insurance companies need accurate enrollment information to monitor member coverage, identify incomplete records, and improve enrollment reporting.
+
+The purpose of this project is to analyze enrollment records and provide meaningful insights through data analysis and visualization.
+
+## Project Objectives
+
+1. Measure total insurance enrollment.
+2. Analyze eligible, ineligible, and pending records.
+3. Compare enrollment across insurance carriers.
+4. Identify monthly enrollment trends.
+5. Detect missing and duplicate records.
+6. Build an interactive Power BI dashboard.
+7. Present findings and business recommendations.
+
+## Tools and Technologies
+
+- Microsoft Excel
+- MySQL Workbench / SQL
+- Python
+- Pandas
+- Power BI
+- ChatGPT for learning and documentation assistance
+
+## Expected Deliverables
+
+- Original sample dataset
+- Cleaned enrollment dataset
+- SQL analysis queries
+- Python data analysis
+- Interactive Power BI dashboard
+- Final project presentation
+
+## Data Privacy
+
+This project uses fictional, synthetic data only. No real consumer, patient, Medicare, or Medicaid personal information will be used.
+
+## Key Business Problems
+
+1. Incomplete member enrollment information.
+2. Duplicate member records.
+3. Missing or inconsistent eligibility statuses.
+4. Limited visibility into insurance plan and carrier enrollment.
+5. Difficulty tracking monthly enrollment trends.
+
+The project will address these potential problems through data cleaning, SQL queries, Python analysis, and Power BI visualization.

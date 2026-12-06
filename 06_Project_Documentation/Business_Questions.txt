@@ -1,0 +1,19 @@
+# Healthcare Insurance Business Questions
+
+1. What is the total number of members in the dataset?
+2. How many members are eligible?
+3. How many members are ineligible?
+4. How many members have pending eligibility reviews?
+5. Which insurance plan has the highest enrollment?
+6. Which insurance carrier has the most members?
+7. Which month has the highest enrollment?
+8. How many records contain missing information?
+9. Are there duplicate member IDs?
+10. What recommendations can improve enrollment data quality?
+
+## Expected Business Value
+
+The analysis should help management understand enrollment patterns, identify data-quality problems, and improve the accuracy of insurance enrollment reporting.
+
+
+================Adding Business problems here ======================
