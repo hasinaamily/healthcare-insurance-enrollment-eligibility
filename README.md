@@ -30,3 +30,5 @@ Eligibility and coverage are separate fields. Counts above describe fictional re
 ## Dataset versions
 
 The generator creates a New York-only sample in `01_Dataset`. It overwrites that sample when run. The Excel input and reporting CSV are separate versions with five states. Use the checked-in reporting CSV to reproduce the dashboard figures.
+## Power BI dashboard
+![Healthcare Insurance Enrollment and Eligibility Dashboard](dashboard-preview.png)
